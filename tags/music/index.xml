@@ -1,4 +1,3086 @@
-<?xml version="1.0" encoding="utf-8" standalone="yes"?><rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom"><channel><title>Music on 🎵 VIRAL BEAT - 動画バイラルトレンドメディア</title><link>https://felice-vita-hub.github.io/tags/music/</link><description>Recent content in Music on 🎵 VIRAL BEAT - 動画バイラルトレンドメディア</description><generator>Hugo -- gohugo.io</generator><language>ja</language><copyright>VIRAL BEAT</copyright><lastBuildDate>Wed, 16 Dec 2026 10:49:53 +0000</lastBuildDate><atom:link href="https://felice-vita-hub.github.io/tags/music/index.xml" rel="self" type="application/rss+xml"/><item><title>【Music】YouTube人気動画ランキング TOP18 - 2026-12-16</title><link>https://felice-vita-hub.github.io/post/youtube-music-2026-12-16/</link><pubDate>Wed, 16 Dec 2026 10:49:53 +0000</pubDate><guid>https://felice-vita-hub.github.io/post/youtube-music-2026-12-16/</guid><description>&lt;h2 id="-music-急上昇ランキング-top18"&gt;🎬 Music 急上昇ランキング TOP18
+<?xml version="1.0" encoding="utf-8" standalone="yes"?><rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom"><channel><title>Music on 🎵 VIRAL BEAT - 動画バイラルトレンドメディア</title><link>https://felice-vita-hub.github.io/tags/music/</link><description>Recent content in Music on 🎵 VIRAL BEAT - 動画バイラルトレンドメディア</description><generator>Hugo -- gohugo.io</generator><language>ja</language><copyright>VIRAL BEAT</copyright><lastBuildDate>Thu, 17 Dec 2026 04:18:03 +0000</lastBuildDate><atom:link href="https://felice-vita-hub.github.io/tags/music/index.xml" rel="self" type="application/rss+xml"/><item><title>【Music】YouTube人気動画ランキング TOP20 - 2026-12-17</title><link>https://felice-vita-hub.github.io/post/youtube-music-2026-12-17/</link><pubDate>Thu, 17 Dec 2026 04:18:03 +0000</pubDate><guid>https://felice-vita-hub.github.io/post/youtube-music-2026-12-17/</guid><description>&lt;h2 id="-music-急上昇ランキング-top20"&gt;🎬 Music 急上昇ランキング TOP20
+&lt;/h2&gt;&lt;p&gt;&lt;strong&gt;更新&lt;/strong&gt;: 2026年12月17日 / &lt;strong&gt;対象動画&lt;/strong&gt;: 20本 / &lt;strong&gt;総視聴数&lt;/strong&gt;: 8,507,004回&lt;/p&gt;
+&lt;h3 id="1位-米津玄師---春が灯りkenshi-yonezu---harugatomori"&gt;1位: 米津玄師 - 春が灯り　Kenshi Yonezu - Harugatomori
+&lt;/h3&gt;
+&lt;div class="video-embed-container youtube-embed"&gt;
+&lt;div class="youtube-wrapper"&gt;
+&lt;iframe
+width="560"
+height="315"
+src="https://www.youtube-nocookie.com/embed/khwBi-fJ1Wo?rel=0&amp;modestbranding=1"
+title="動画"
+frameborder="0"
+allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture"
+allowfullscreen
+loading="lazy"&gt;
+&lt;/iframe&gt;
+&lt;/div&gt;
+&lt;/div&gt;
+&lt;style&gt;
+.video-embed-container {
+margin: 20px 0;
+border-radius: 12px;
+overflow: hidden;
+box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+}
+.youtube-wrapper {
+position: relative;
+padding-bottom: 56.25%;
+height: 0;
+overflow: hidden;
+background: #000;
+}
+.youtube-wrapper iframe {
+position: absolute;
+top: 0;
+left: 0;
+width: 100%;
+height: 100%;
+border: 0;
+}
+.tiktok-wrapper {
+display: flex;
+justify-content: center;
+margin: 20px 0;
+}
+.tiktok-embed {
+max-width: 605px;
+min-width: 325px;
+}
+.instagram-wrapper {
+display: flex;
+justify-content: center;
+margin: 20px 0;
+}
+.instagram-media {
+max-width: 540px;
+min-width: 326px;
+}
+.twitter-wrapper {
+display: flex;
+justify-content: center;
+margin: 20px 0;
+}
+.video-placeholder,
+.tiktok-placeholder,
+.instagram-placeholder,
+.twitter-placeholder {
+background: var(--card-background);
+border: 2px dashed var(--card-separator-color);
+border-radius: 12px;
+padding: 30px;
+text-align: center;
+color: var(--card-text-color-main);
+}
+.video-placeholder p,
+.tiktok-placeholder p,
+.instagram-placeholder p,
+.twitter-placeholder p {
+margin-bottom: 15px;
+font-size: 1.1rem;
+font-weight: 500;
+}
+.video-placeholder a,
+.tiktok-placeholder a,
+.instagram-placeholder a,
+.twitter-placeholder a {
+display: inline-block;
+padding: 10px 20px;
+background: var(--accent-color);
+color: white;
+text-decoration: none;
+border-radius: 6px;
+font-weight: 500;
+transition: background 0.2s ease;
+}
+.video-placeholder a:hover,
+.tiktok-placeholder a:hover,
+.instagram-placeholder a:hover,
+.twitter-placeholder a:hover {
+background: var(--accent-color-darker);
+}
+@media (max-width: 768px) {
+.video-embed-container {
+margin: 15px -10px;
+border-radius: 8px;
+}
+.youtube-wrapper iframe {
+border-radius: 0;
+}
+.tiktok-embed,
+.instagram-media {
+min-width: 300px;
+max-width: 100%;
+}
+}
+.youtube-embed {
+border-left: 4px solid #FF0000;
+}
+.tiktok-embed {
+border-left: 4px solid #000000;
+}
+.instagram-embed {
+border-left: 4px solid #E4405F;
+}
+.twitter-embed {
+border-left: 4px solid #1DA1F2;
+}
+&lt;/style&gt;
+&lt;table&gt;
+&lt;thead&gt;
+&lt;tr&gt;
+&lt;th&gt;項目&lt;/th&gt;
+&lt;th&gt;データ&lt;/th&gt;
+&lt;/tr&gt;
+&lt;/thead&gt;
+&lt;tbody&gt;
+&lt;tr&gt;
+&lt;td&gt;チャンネル&lt;/td&gt;
+&lt;td&gt;Kenshi Yonezu 米津玄師&lt;/td&gt;
+&lt;/tr&gt;
+&lt;tr&gt;
+&lt;td&gt;視聴数&lt;/td&gt;
+&lt;td&gt;3,828,933回&lt;/td&gt;
+&lt;/tr&gt;
+&lt;tr&gt;
+&lt;td&gt;いいね&lt;/td&gt;
+&lt;td&gt;87,643&lt;/td&gt;
+&lt;/tr&gt;
+&lt;tr&gt;
+&lt;td&gt;総合ランキング&lt;/td&gt;
+&lt;td&gt;1位&lt;/td&gt;
+&lt;/tr&gt;
+&lt;/tbody&gt;
+&lt;/table&gt;
+&lt;p&gt;&lt;a class="link" href="https://www.youtube.com/watch?v=khwBi-fJ1Wo" target="_blank" rel="noopener"
+&gt;📺 YouTubeで視聴&lt;/a&gt;&lt;/p&gt;
+&lt;h3 id="2位-illit-아일릿-체포하겠어-youre-under-arrest-tbscdtv-live-live"&gt;2位: ILLIT (아일릿) ‘체포하겠어 (You’re Under Arrest)’ @TBS「CDTV LIVE! LIVE!」
+&lt;/h3&gt;
+&lt;div class="video-embed-container youtube-embed"&gt;
+&lt;div class="youtube-wrapper"&gt;
+&lt;iframe
+width="560"
+height="315"
+src="https://www.youtube-nocookie.com/embed/wMGpj3HZjHE?rel=0&amp;modestbranding=1"
+title="動画"
+frameborder="0"
+allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture"
+allowfullscreen
+loading="lazy"&gt;
+&lt;/iframe&gt;
+&lt;/div&gt;
+&lt;/div&gt;
+&lt;style&gt;
+.video-embed-container {
+margin: 20px 0;
+border-radius: 12px;
+overflow: hidden;
+box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+}
+.youtube-wrapper {
+position: relative;
+padding-bottom: 56.25%;
+height: 0;
+overflow: hidden;
+background: #000;
+}
+.youtube-wrapper iframe {
+position: absolute;
+top: 0;
+left: 0;
+width: 100%;
+height: 100%;
+border: 0;
+}
+.tiktok-wrapper {
+display: flex;
+justify-content: center;
+margin: 20px 0;
+}
+.tiktok-embed {
+max-width: 605px;
+min-width: 325px;
+}
+.instagram-wrapper {
+display: flex;
+justify-content: center;
+margin: 20px 0;
+}
+.instagram-media {
+max-width: 540px;
+min-width: 326px;
+}
+.twitter-wrapper {
+display: flex;
+justify-content: center;
+margin: 20px 0;
+}
+.video-placeholder,
+.tiktok-placeholder,
+.instagram-placeholder,
+.twitter-placeholder {
+background: var(--card-background);
+border: 2px dashed var(--card-separator-color);
+border-radius: 12px;
+padding: 30px;
+text-align: center;
+color: var(--card-text-color-main);
+}
+.video-placeholder p,
+.tiktok-placeholder p,
+.instagram-placeholder p,
+.twitter-placeholder p {
+margin-bottom: 15px;
+font-size: 1.1rem;
+font-weight: 500;
+}
+.video-placeholder a,
+.tiktok-placeholder a,
+.instagram-placeholder a,
+.twitter-placeholder a {
+display: inline-block;
+padding: 10px 20px;
+background: var(--accent-color);
+color: white;
+text-decoration: none;
+border-radius: 6px;
+font-weight: 500;
+transition: background 0.2s ease;
+}
+.video-placeholder a:hover,
+.tiktok-placeholder a:hover,
+.instagram-placeholder a:hover,
+.twitter-placeholder a:hover {
+background: var(--accent-color-darker);
+}
+@media (max-width: 768px) {
+.video-embed-container {
+margin: 15px -10px;
+border-radius: 8px;
+}
+.youtube-wrapper iframe {
+border-radius: 0;
+}
+.tiktok-embed,
+.instagram-media {
+min-width: 300px;
+max-width: 100%;
+}
+}
+.youtube-embed {
+border-left: 4px solid #FF0000;
+}
+.tiktok-embed {
+border-left: 4px solid #000000;
+}
+.instagram-embed {
+border-left: 4px solid #E4405F;
+}
+.twitter-embed {
+border-left: 4px solid #1DA1F2;
+}
+&lt;/style&gt;
+&lt;table&gt;
+&lt;thead&gt;
+&lt;tr&gt;
+&lt;th&gt;項目&lt;/th&gt;
+&lt;th&gt;データ&lt;/th&gt;
+&lt;/tr&gt;
+&lt;/thead&gt;
+&lt;tbody&gt;
+&lt;tr&gt;
+&lt;td&gt;チャンネル&lt;/td&gt;
+&lt;td&gt;ILLIT&lt;/td&gt;
+&lt;/tr&gt;
+&lt;tr&gt;
+&lt;td&gt;視聴数&lt;/td&gt;
+&lt;td&gt;1,170,262回&lt;/td&gt;
+&lt;/tr&gt;
+&lt;tr&gt;
+&lt;td&gt;いいね&lt;/td&gt;
+&lt;td&gt;24,593&lt;/td&gt;
+&lt;/tr&gt;
+&lt;tr&gt;
+&lt;td&gt;総合ランキング&lt;/td&gt;
+&lt;td&gt;3位&lt;/td&gt;
+&lt;/tr&gt;
+&lt;/tbody&gt;
+&lt;/table&gt;
+&lt;p&gt;&lt;a class="link" href="https://www.youtube.com/watch?v=wMGpj3HZjHE" target="_blank" rel="noopener"
+&gt;📺 YouTubeで視聴&lt;/a&gt;&lt;/p&gt;
+&lt;h3 id="3位-sixtones--6thアルバムimma初回盤b収録ユニット曲digest"&gt;3位: SixTONES – 6thアルバム「I’MMA」初回盤B収録ユニット曲digeST
+&lt;/h3&gt;
+&lt;div class="video-embed-container youtube-embed"&gt;
+&lt;div class="youtube-wrapper"&gt;
+&lt;iframe
+width="560"
+height="315"
+src="https://www.youtube-nocookie.com/embed/t_U1Llo9S9w?rel=0&amp;modestbranding=1"
+title="動画"
+frameborder="0"
+allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture"
+allowfullscreen
+loading="lazy"&gt;
+&lt;/iframe&gt;
+&lt;/div&gt;
+&lt;/div&gt;
+&lt;style&gt;
+.video-embed-container {
+margin: 20px 0;
+border-radius: 12px;
+overflow: hidden;
+box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+}
+.youtube-wrapper {
+position: relative;
+padding-bottom: 56.25%;
+height: 0;
+overflow: hidden;
+background: #000;
+}
+.youtube-wrapper iframe {
+position: absolute;
+top: 0;
+left: 0;
+width: 100%;
+height: 100%;
+border: 0;
+}
+.tiktok-wrapper {
+display: flex;
+justify-content: center;
+margin: 20px 0;
+}
+.tiktok-embed {
+max-width: 605px;
+min-width: 325px;
+}
+.instagram-wrapper {
+display: flex;
+justify-content: center;
+margin: 20px 0;
+}
+.instagram-media {
+max-width: 540px;
+min-width: 326px;
+}
+.twitter-wrapper {
+display: flex;
+justify-content: center;
+margin: 20px 0;
+}
+.video-placeholder,
+.tiktok-placeholder,
+.instagram-placeholder,
+.twitter-placeholder {
+background: var(--card-background);
+border: 2px dashed var(--card-separator-color);
+border-radius: 12px;
+padding: 30px;
+text-align: center;
+color: var(--card-text-color-main);
+}
+.video-placeholder p,
+.tiktok-placeholder p,
+.instagram-placeholder p,
+.twitter-placeholder p {
+margin-bottom: 15px;
+font-size: 1.1rem;
+font-weight: 500;
+}
+.video-placeholder a,
+.tiktok-placeholder a,
+.instagram-placeholder a,
+.twitter-placeholder a {
+display: inline-block;
+padding: 10px 20px;
+background: var(--accent-color);
+color: white;
+text-decoration: none;
+border-radius: 6px;
+font-weight: 500;
+transition: background 0.2s ease;
+}
+.video-placeholder a:hover,
+.tiktok-placeholder a:hover,
+.instagram-placeholder a:hover,
+.twitter-placeholder a:hover {
+background: var(--accent-color-darker);
+}
+@media (max-width: 768px) {
+.video-embed-container {
+margin: 15px -10px;
+border-radius: 8px;
+}
+.youtube-wrapper iframe {
+border-radius: 0;
+}
+.tiktok-embed,
+.instagram-media {
+min-width: 300px;
+max-width: 100%;
+}
+}
+.youtube-embed {
+border-left: 4px solid #FF0000;
+}
+.tiktok-embed {
+border-left: 4px solid #000000;
+}
+.instagram-embed {
+border-left: 4px solid #E4405F;
+}
+.twitter-embed {
+border-left: 4px solid #1DA1F2;
+}
+&lt;/style&gt;
+&lt;table&gt;
+&lt;thead&gt;
+&lt;tr&gt;
+&lt;th&gt;項目&lt;/th&gt;
+&lt;th&gt;データ&lt;/th&gt;
+&lt;/tr&gt;
+&lt;/thead&gt;
+&lt;tbody&gt;
+&lt;tr&gt;
+&lt;td&gt;チャンネル&lt;/td&gt;
+&lt;td&gt;SixTONES&lt;/td&gt;
+&lt;/tr&gt;
+&lt;tr&gt;
+&lt;td&gt;視聴数&lt;/td&gt;
+&lt;td&gt;614,236回&lt;/td&gt;
+&lt;/tr&gt;
+&lt;tr&gt;
+&lt;td&gt;いいね&lt;/td&gt;
+&lt;td&gt;43,223&lt;/td&gt;
+&lt;/tr&gt;
+&lt;tr&gt;
+&lt;td&gt;総合ランキング&lt;/td&gt;
+&lt;td&gt;7位&lt;/td&gt;
+&lt;/tr&gt;
+&lt;/tbody&gt;
+&lt;/table&gt;
+&lt;p&gt;&lt;a class="link" href="https://www.youtube.com/watch?v=t_U1Llo9S9w" target="_blank" rel="noopener"
+&gt;📺 YouTubeで視聴&lt;/a&gt;&lt;/p&gt;
+&lt;h3 id="4位-slidin--moving-camera-"&gt;4位: Slidin -Moving Camera-
+&lt;/h3&gt;
+&lt;div class="video-embed-container youtube-embed"&gt;
+&lt;div class="youtube-wrapper"&gt;
+&lt;iframe
+width="560"
+height="315"
+src="https://www.youtube-nocookie.com/embed/xs7Zn0kPQ5c?rel=0&amp;modestbranding=1"
+title="動画"
+frameborder="0"
+allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture"
+allowfullscreen
+loading="lazy"&gt;
+&lt;/iframe&gt;
+&lt;/div&gt;
+&lt;/div&gt;
+&lt;style&gt;
+.video-embed-container {
+margin: 20px 0;
+border-radius: 12px;
+overflow: hidden;
+box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+}
+.youtube-wrapper {
+position: relative;
+padding-bottom: 56.25%;
+height: 0;
+overflow: hidden;
+background: #000;
+}
+.youtube-wrapper iframe {
+position: absolute;
+top: 0;
+left: 0;
+width: 100%;
+height: 100%;
+border: 0;
+}
+.tiktok-wrapper {
+display: flex;
+justify-content: center;
+margin: 20px 0;
+}
+.tiktok-embed {
+max-width: 605px;
+min-width: 325px;
+}
+.instagram-wrapper {
+display: flex;
+justify-content: center;
+margin: 20px 0;
+}
+.instagram-media {
+max-width: 540px;
+min-width: 326px;
+}
+.twitter-wrapper {
+display: flex;
+justify-content: center;
+margin: 20px 0;
+}
+.video-placeholder,
+.tiktok-placeholder,
+.instagram-placeholder,
+.twitter-placeholder {
+background: var(--card-background);
+border: 2px dashed var(--card-separator-color);
+border-radius: 12px;
+padding: 30px;
+text-align: center;
+color: var(--card-text-color-main);
+}
+.video-placeholder p,
+.tiktok-placeholder p,
+.instagram-placeholder p,
+.twitter-placeholder p {
+margin-bottom: 15px;
+font-size: 1.1rem;
+font-weight: 500;
+}
+.video-placeholder a,
+.tiktok-placeholder a,
+.instagram-placeholder a,
+.twitter-placeholder a {
+display: inline-block;
+padding: 10px 20px;
+background: var(--accent-color);
+color: white;
+text-decoration: none;
+border-radius: 6px;
+font-weight: 500;
+transition: background 0.2s ease;
+}
+.video-placeholder a:hover,
+.tiktok-placeholder a:hover,
+.instagram-placeholder a:hover,
+.twitter-placeholder a:hover {
+background: var(--accent-color-darker);
+}
+@media (max-width: 768px) {
+.video-embed-container {
+margin: 15px -10px;
+border-radius: 8px;
+}
+.youtube-wrapper iframe {
+border-radius: 0;
+}
+.tiktok-embed,
+.instagram-media {
+min-width: 300px;
+max-width: 100%;
+}
+}
+.youtube-embed {
+border-left: 4px solid #FF0000;
+}
+.tiktok-embed {
+border-left: 4px solid #000000;
+}
+.instagram-embed {
+border-left: 4px solid #E4405F;
+}
+.twitter-embed {
+border-left: 4px solid #1DA1F2;
+}
+&lt;/style&gt;
+&lt;table&gt;
+&lt;thead&gt;
+&lt;tr&gt;
+&lt;th&gt;項目&lt;/th&gt;
+&lt;th&gt;データ&lt;/th&gt;
+&lt;/tr&gt;
+&lt;/thead&gt;
+&lt;tbody&gt;
+&lt;tr&gt;
+&lt;td&gt;チャンネル&lt;/td&gt;
+&lt;td&gt;HANA official&lt;/td&gt;
+&lt;/tr&gt;
+&lt;tr&gt;
+&lt;td&gt;視聴数&lt;/td&gt;
+&lt;td&gt;419,044回&lt;/td&gt;
+&lt;/tr&gt;
+&lt;tr&gt;
+&lt;td&gt;いいね&lt;/td&gt;
+&lt;td&gt;13,236&lt;/td&gt;
+&lt;/tr&gt;
+&lt;tr&gt;
+&lt;td&gt;総合ランキング&lt;/td&gt;
+&lt;td&gt;15位&lt;/td&gt;
+&lt;/tr&gt;
+&lt;/tbody&gt;
+&lt;/table&gt;
+&lt;p&gt;&lt;a class="link" href="https://www.youtube.com/watch?v=xs7Zn0kPQ5c" target="_blank" rel="noopener"
+&gt;📺 YouTubeで視聴&lt;/a&gt;&lt;/p&gt;
+&lt;h3 id="5位-吉田仁人---東京-from-2nd-ep東京リリース記念パーティー"&gt;5位: 吉田仁人 - 東京 (from 2nd EP「東京」リリース記念パーティー)
+&lt;/h3&gt;
+&lt;div class="video-embed-container youtube-embed"&gt;
+&lt;div class="youtube-wrapper"&gt;
+&lt;iframe
+width="560"
+height="315"
+src="https://www.youtube-nocookie.com/embed/Cd2JPX0Rwds?rel=0&amp;modestbranding=1"
+title="動画"
+frameborder="0"
+allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture"
+allowfullscreen
+loading="lazy"&gt;
+&lt;/iframe&gt;
+&lt;/div&gt;
+&lt;/div&gt;
+&lt;style&gt;
+.video-embed-container {
+margin: 20px 0;
+border-radius: 12px;
+overflow: hidden;
+box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+}
+.youtube-wrapper {
+position: relative;
+padding-bottom: 56.25%;
+height: 0;
+overflow: hidden;
+background: #000;
+}
+.youtube-wrapper iframe {
+position: absolute;
+top: 0;
+left: 0;
+width: 100%;
+height: 100%;
+border: 0;
+}
+.tiktok-wrapper {
+display: flex;
+justify-content: center;
+margin: 20px 0;
+}
+.tiktok-embed {
+max-width: 605px;
+min-width: 325px;
+}
+.instagram-wrapper {
+display: flex;
+justify-content: center;
+margin: 20px 0;
+}
+.instagram-media {
+max-width: 540px;
+min-width: 326px;
+}
+.twitter-wrapper {
+display: flex;
+justify-content: center;
+margin: 20px 0;
+}
+.video-placeholder,
+.tiktok-placeholder,
+.instagram-placeholder,
+.twitter-placeholder {
+background: var(--card-background);
+border: 2px dashed var(--card-separator-color);
+border-radius: 12px;
+padding: 30px;
+text-align: center;
+color: var(--card-text-color-main);
+}
+.video-placeholder p,
+.tiktok-placeholder p,
+.instagram-placeholder p,
+.twitter-placeholder p {
+margin-bottom: 15px;
+font-size: 1.1rem;
+font-weight: 500;
+}
+.video-placeholder a,
+.tiktok-placeholder a,
+.instagram-placeholder a,
+.twitter-placeholder a {
+display: inline-block;
+padding: 10px 20px;
+background: var(--accent-color);
+color: white;
+text-decoration: none;
+border-radius: 6px;
+font-weight: 500;
+transition: background 0.2s ease;
+}
+.video-placeholder a:hover,
+.tiktok-placeholder a:hover,
+.instagram-placeholder a:hover,
+.twitter-placeholder a:hover {
+background: var(--accent-color-darker);
+}
+@media (max-width: 768px) {
+.video-embed-container {
+margin: 15px -10px;
+border-radius: 8px;
+}
+.youtube-wrapper iframe {
+border-radius: 0;
+}
+.tiktok-embed,
+.instagram-media {
+min-width: 300px;
+max-width: 100%;
+}
+}
+.youtube-embed {
+border-left: 4px solid #FF0000;
+}
+.tiktok-embed {
+border-left: 4px solid #000000;
+}
+.instagram-embed {
+border-left: 4px solid #E4405F;
+}
+.twitter-embed {
+border-left: 4px solid #1DA1F2;
+}
+&lt;/style&gt;
+&lt;table&gt;
+&lt;thead&gt;
+&lt;tr&gt;
+&lt;th&gt;項目&lt;/th&gt;
+&lt;th&gt;データ&lt;/th&gt;
+&lt;/tr&gt;
+&lt;/thead&gt;
+&lt;tbody&gt;
+&lt;tr&gt;
+&lt;td&gt;チャンネル&lt;/td&gt;
+&lt;td&gt;M!LK&lt;/td&gt;
+&lt;/tr&gt;
+&lt;tr&gt;
+&lt;td&gt;視聴数&lt;/td&gt;
+&lt;td&gt;348,898回&lt;/td&gt;
+&lt;/tr&gt;
+&lt;tr&gt;
+&lt;td&gt;いいね&lt;/td&gt;
+&lt;td&gt;29,388&lt;/td&gt;
+&lt;/tr&gt;
+&lt;tr&gt;
+&lt;td&gt;総合ランキング&lt;/td&gt;
+&lt;td&gt;18位&lt;/td&gt;
+&lt;/tr&gt;
+&lt;/tbody&gt;
+&lt;/table&gt;
+&lt;p&gt;&lt;a class="link" href="https://www.youtube.com/watch?v=Cd2JPX0Rwds" target="_blank" rel="noopener"
+&gt;📺 YouTubeで視聴&lt;/a&gt;&lt;/p&gt;
+&lt;h3 id="6位-サカナクション---グッドバイ-from-sakanaquarium-光-online期間限定公開"&gt;6位: サカナクション / グッドバイ from 「SAKANAQUARIUM 光 ONLINE」【期間限定公開】
+&lt;/h3&gt;
+&lt;div class="video-embed-container youtube-embed"&gt;
+&lt;div class="youtube-wrapper"&gt;
+&lt;iframe
+width="560"
+height="315"
+src="https://www.youtube-nocookie.com/embed/yMjxytGjvLE?rel=0&amp;modestbranding=1"
+title="動画"
+frameborder="0"
+allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture"
+allowfullscreen
+loading="lazy"&gt;
+&lt;/iframe&gt;
+&lt;/div&gt;
+&lt;/div&gt;
+&lt;style&gt;
+.video-embed-container {
+margin: 20px 0;
+border-radius: 12px;
+overflow: hidden;
+box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+}
+.youtube-wrapper {
+position: relative;
+padding-bottom: 56.25%;
+height: 0;
+overflow: hidden;
+background: #000;
+}
+.youtube-wrapper iframe {
+position: absolute;
+top: 0;
+left: 0;
+width: 100%;
+height: 100%;
+border: 0;
+}
+.tiktok-wrapper {
+display: flex;
+justify-content: center;
+margin: 20px 0;
+}
+.tiktok-embed {
+max-width: 605px;
+min-width: 325px;
+}
+.instagram-wrapper {
+display: flex;
+justify-content: center;
+margin: 20px 0;
+}
+.instagram-media {
+max-width: 540px;
+min-width: 326px;
+}
+.twitter-wrapper {
+display: flex;
+justify-content: center;
+margin: 20px 0;
+}
+.video-placeholder,
+.tiktok-placeholder,
+.instagram-placeholder,
+.twitter-placeholder {
+background: var(--card-background);
+border: 2px dashed var(--card-separator-color);
+border-radius: 12px;
+padding: 30px;
+text-align: center;
+color: var(--card-text-color-main);
+}
+.video-placeholder p,
+.tiktok-placeholder p,
+.instagram-placeholder p,
+.twitter-placeholder p {
+margin-bottom: 15px;
+font-size: 1.1rem;
+font-weight: 500;
+}
+.video-placeholder a,
+.tiktok-placeholder a,
+.instagram-placeholder a,
+.twitter-placeholder a {
+display: inline-block;
+padding: 10px 20px;
+background: var(--accent-color);
+color: white;
+text-decoration: none;
+border-radius: 6px;
+font-weight: 500;
+transition: background 0.2s ease;
+}
+.video-placeholder a:hover,
+.tiktok-placeholder a:hover,
+.instagram-placeholder a:hover,
+.twitter-placeholder a:hover {
+background: var(--accent-color-darker);
+}
+@media (max-width: 768px) {
+.video-embed-container {
+margin: 15px -10px;
+border-radius: 8px;
+}
+.youtube-wrapper iframe {
+border-radius: 0;
+}
+.tiktok-embed,
+.instagram-media {
+min-width: 300px;
+max-width: 100%;
+}
+}
+.youtube-embed {
+border-left: 4px solid #FF0000;
+}
+.tiktok-embed {
+border-left: 4px solid #000000;
+}
+.instagram-embed {
+border-left: 4px solid #E4405F;
+}
+.twitter-embed {
+border-left: 4px solid #1DA1F2;
+}
+&lt;/style&gt;
+&lt;table&gt;
+&lt;thead&gt;
+&lt;tr&gt;
+&lt;th&gt;項目&lt;/th&gt;
+&lt;th&gt;データ&lt;/th&gt;
+&lt;/tr&gt;
+&lt;/thead&gt;
+&lt;tbody&gt;
+&lt;tr&gt;
+&lt;td&gt;チャンネル&lt;/td&gt;
+&lt;td&gt;サカナクション sakanaction&lt;/td&gt;
+&lt;/tr&gt;
+&lt;tr&gt;
+&lt;td&gt;視聴数&lt;/td&gt;
+&lt;td&gt;315,489回&lt;/td&gt;
+&lt;/tr&gt;
+&lt;tr&gt;
+&lt;td&gt;いいね&lt;/td&gt;
+&lt;td&gt;9,706&lt;/td&gt;
+&lt;/tr&gt;
+&lt;tr&gt;
+&lt;td&gt;総合ランキング&lt;/td&gt;
+&lt;td&gt;24位&lt;/td&gt;
+&lt;/tr&gt;
+&lt;/tbody&gt;
+&lt;/table&gt;
+&lt;p&gt;&lt;a class="link" href="https://www.youtube.com/watch?v=yMjxytGjvLE" target="_blank" rel="noopener"
+&gt;📺 YouTubeで視聴&lt;/a&gt;&lt;/p&gt;
+&lt;h3 id="7位-gre4n-boyz-愛唄mv"&gt;7位: GRe4N BOYZ /「愛唄」MV
+&lt;/h3&gt;
+&lt;div class="video-embed-container youtube-embed"&gt;
+&lt;div class="youtube-wrapper"&gt;
+&lt;iframe
+width="560"
+height="315"
+src="https://www.youtube-nocookie.com/embed/lQUp5niLGiE?rel=0&amp;modestbranding=1"
+title="動画"
+frameborder="0"
+allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture"
+allowfullscreen
+loading="lazy"&gt;
+&lt;/iframe&gt;
+&lt;/div&gt;
+&lt;/div&gt;
+&lt;style&gt;
+.video-embed-container {
+margin: 20px 0;
+border-radius: 12px;
+overflow: hidden;
+box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+}
+.youtube-wrapper {
+position: relative;
+padding-bottom: 56.25%;
+height: 0;
+overflow: hidden;
+background: #000;
+}
+.youtube-wrapper iframe {
+position: absolute;
+top: 0;
+left: 0;
+width: 100%;
+height: 100%;
+border: 0;
+}
+.tiktok-wrapper {
+display: flex;
+justify-content: center;
+margin: 20px 0;
+}
+.tiktok-embed {
+max-width: 605px;
+min-width: 325px;
+}
+.instagram-wrapper {
+display: flex;
+justify-content: center;
+margin: 20px 0;
+}
+.instagram-media {
+max-width: 540px;
+min-width: 326px;
+}
+.twitter-wrapper {
+display: flex;
+justify-content: center;
+margin: 20px 0;
+}
+.video-placeholder,
+.tiktok-placeholder,
+.instagram-placeholder,
+.twitter-placeholder {
+background: var(--card-background);
+border: 2px dashed var(--card-separator-color);
+border-radius: 12px;
+padding: 30px;
+text-align: center;
+color: var(--card-text-color-main);
+}
+.video-placeholder p,
+.tiktok-placeholder p,
+.instagram-placeholder p,
+.twitter-placeholder p {
+margin-bottom: 15px;
+font-size: 1.1rem;
+font-weight: 500;
+}
+.video-placeholder a,
+.tiktok-placeholder a,
+.instagram-placeholder a,
+.twitter-placeholder a {
+display: inline-block;
+padding: 10px 20px;
+background: var(--accent-color);
+color: white;
+text-decoration: none;
+border-radius: 6px;
+font-weight: 500;
+transition: background 0.2s ease;
+}
+.video-placeholder a:hover,
+.tiktok-placeholder a:hover,
+.instagram-placeholder a:hover,
+.twitter-placeholder a:hover {
+background: var(--accent-color-darker);
+}
+@media (max-width: 768px) {
+.video-embed-container {
+margin: 15px -10px;
+border-radius: 8px;
+}
+.youtube-wrapper iframe {
+border-radius: 0;
+}
+.tiktok-embed,
+.instagram-media {
+min-width: 300px;
+max-width: 100%;
+}
+}
+.youtube-embed {
+border-left: 4px solid #FF0000;
+}
+.tiktok-embed {
+border-left: 4px solid #000000;
+}
+.instagram-embed {
+border-left: 4px solid #E4405F;
+}
+.twitter-embed {
+border-left: 4px solid #1DA1F2;
+}
+&lt;/style&gt;
+&lt;table&gt;
+&lt;thead&gt;
+&lt;tr&gt;
+&lt;th&gt;項目&lt;/th&gt;
+&lt;th&gt;データ&lt;/th&gt;
+&lt;/tr&gt;
+&lt;/thead&gt;
+&lt;tbody&gt;
+&lt;tr&gt;
+&lt;td&gt;チャンネル&lt;/td&gt;
+&lt;td&gt;GRe4N BOYZ&lt;/td&gt;
+&lt;/tr&gt;
+&lt;tr&gt;
+&lt;td&gt;視聴数&lt;/td&gt;
+&lt;td&gt;307,451回&lt;/td&gt;
+&lt;/tr&gt;
+&lt;tr&gt;
+&lt;td&gt;いいね&lt;/td&gt;
+&lt;td&gt;5,904&lt;/td&gt;
+&lt;/tr&gt;
+&lt;tr&gt;
+&lt;td&gt;総合ランキング&lt;/td&gt;
+&lt;td&gt;25位&lt;/td&gt;
+&lt;/tr&gt;
+&lt;/tbody&gt;
+&lt;/table&gt;
+&lt;p&gt;&lt;a class="link" href="https://www.youtube.com/watch?v=lQUp5niLGiE" target="_blank" rel="noopener"
+&gt;📺 YouTubeで視聴&lt;/a&gt;&lt;/p&gt;
+&lt;h3 id="8位-初星学園-海奏ララバイofficial-music-video-hatsuboshi-gakuen---ocean-lullaby"&gt;8位: 初星学園 「海奏ララバイ」Official Music Video (HATSUBOSHI GAKUEN - Ocean Lullaby)
+&lt;/h3&gt;
+&lt;div class="video-embed-container youtube-embed"&gt;
+&lt;div class="youtube-wrapper"&gt;
+&lt;iframe
+width="560"
+height="315"
+src="https://www.youtube-nocookie.com/embed/MRIGyEg6qps?rel=0&amp;modestbranding=1"
+title="動画"
+frameborder="0"
+allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture"
+allowfullscreen
+loading="lazy"&gt;
+&lt;/iframe&gt;
+&lt;/div&gt;
+&lt;/div&gt;
+&lt;style&gt;
+.video-embed-container {
+margin: 20px 0;
+border-radius: 12px;
+overflow: hidden;
+box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+}
+.youtube-wrapper {
+position: relative;
+padding-bottom: 56.25%;
+height: 0;
+overflow: hidden;
+background: #000;
+}
+.youtube-wrapper iframe {
+position: absolute;
+top: 0;
+left: 0;
+width: 100%;
+height: 100%;
+border: 0;
+}
+.tiktok-wrapper {
+display: flex;
+justify-content: center;
+margin: 20px 0;
+}
+.tiktok-embed {
+max-width: 605px;
+min-width: 325px;
+}
+.instagram-wrapper {
+display: flex;
+justify-content: center;
+margin: 20px 0;
+}
+.instagram-media {
+max-width: 540px;
+min-width: 326px;
+}
+.twitter-wrapper {
+display: flex;
+justify-content: center;
+margin: 20px 0;
+}
+.video-placeholder,
+.tiktok-placeholder,
+.instagram-placeholder,
+.twitter-placeholder {
+background: var(--card-background);
+border: 2px dashed var(--card-separator-color);
+border-radius: 12px;
+padding: 30px;
+text-align: center;
+color: var(--card-text-color-main);
+}
+.video-placeholder p,
+.tiktok-placeholder p,
+.instagram-placeholder p,
+.twitter-placeholder p {
+margin-bottom: 15px;
+font-size: 1.1rem;
+font-weight: 500;
+}
+.video-placeholder a,
+.tiktok-placeholder a,
+.instagram-placeholder a,
+.twitter-placeholder a {
+display: inline-block;
+padding: 10px 20px;
+background: var(--accent-color);
+color: white;
+text-decoration: none;
+border-radius: 6px;
+font-weight: 500;
+transition: background 0.2s ease;
+}
+.video-placeholder a:hover,
+.tiktok-placeholder a:hover,
+.instagram-placeholder a:hover,
+.twitter-placeholder a:hover {
+background: var(--accent-color-darker);
+}
+@media (max-width: 768px) {
+.video-embed-container {
+margin: 15px -10px;
+border-radius: 8px;
+}
+.youtube-wrapper iframe {
+border-radius: 0;
+}
+.tiktok-embed,
+.instagram-media {
+min-width: 300px;
+max-width: 100%;
+}
+}
+.youtube-embed {
+border-left: 4px solid #FF0000;
+}
+.tiktok-embed {
+border-left: 4px solid #000000;
+}
+.instagram-embed {
+border-left: 4px solid #E4405F;
+}
+.twitter-embed {
+border-left: 4px solid #1DA1F2;
+}
+&lt;/style&gt;
+&lt;table&gt;
+&lt;thead&gt;
+&lt;tr&gt;
+&lt;th&gt;項目&lt;/th&gt;
+&lt;th&gt;データ&lt;/th&gt;
+&lt;/tr&gt;
+&lt;/thead&gt;
+&lt;tbody&gt;
+&lt;tr&gt;
+&lt;td&gt;チャンネル&lt;/td&gt;
+&lt;td&gt;初星学園&lt;/td&gt;
+&lt;/tr&gt;
+&lt;tr&gt;
+&lt;td&gt;視聴数&lt;/td&gt;
+&lt;td&gt;301,373回&lt;/td&gt;
+&lt;/tr&gt;
+&lt;tr&gt;
+&lt;td&gt;いいね&lt;/td&gt;
+&lt;td&gt;10,664&lt;/td&gt;
+&lt;/tr&gt;
+&lt;tr&gt;
+&lt;td&gt;総合ランキング&lt;/td&gt;
+&lt;td&gt;26位&lt;/td&gt;
+&lt;/tr&gt;
+&lt;/tbody&gt;
+&lt;/table&gt;
+&lt;p&gt;&lt;a class="link" href="https://www.youtube.com/watch?v=MRIGyEg6qps" target="_blank" rel="noopener"
+&gt;📺 YouTubeで視聴&lt;/a&gt;&lt;/p&gt;
+&lt;h3 id="9位-脳漿炸裂ガール-歌ってみた--めいちゃん--ツバサ--てんぱ--弱酸性"&gt;9位: 脳漿炸裂ガール 歌ってみた / めいちゃん × ツバサ × てんぱ × 弱酸性
+&lt;/h3&gt;
+&lt;div class="video-embed-container youtube-embed"&gt;
+&lt;div class="youtube-wrapper"&gt;
+&lt;iframe
+width="560"
+height="315"
+src="https://www.youtube-nocookie.com/embed/QTES-Ku-Cb0?rel=0&amp;modestbranding=1"
+title="動画"
+frameborder="0"
+allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture"
+allowfullscreen
+loading="lazy"&gt;
+&lt;/iframe&gt;
+&lt;/div&gt;
+&lt;/div&gt;
+&lt;style&gt;
+.video-embed-container {
+margin: 20px 0;
+border-radius: 12px;
+overflow: hidden;
+box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+}
+.youtube-wrapper {
+position: relative;
+padding-bottom: 56.25%;
+height: 0;
+overflow: hidden;
+background: #000;
+}
+.youtube-wrapper iframe {
+position: absolute;
+top: 0;
+left: 0;
+width: 100%;
+height: 100%;
+border: 0;
+}
+.tiktok-wrapper {
+display: flex;
+justify-content: center;
+margin: 20px 0;
+}
+.tiktok-embed {
+max-width: 605px;
+min-width: 325px;
+}
+.instagram-wrapper {
+display: flex;
+justify-content: center;
+margin: 20px 0;
+}
+.instagram-media {
+max-width: 540px;
+min-width: 326px;
+}
+.twitter-wrapper {
+display: flex;
+justify-content: center;
+margin: 20px 0;
+}
+.video-placeholder,
+.tiktok-placeholder,
+.instagram-placeholder,
+.twitter-placeholder {
+background: var(--card-background);
+border: 2px dashed var(--card-separator-color);
+border-radius: 12px;
+padding: 30px;
+text-align: center;
+color: var(--card-text-color-main);
+}
+.video-placeholder p,
+.tiktok-placeholder p,
+.instagram-placeholder p,
+.twitter-placeholder p {
+margin-bottom: 15px;
+font-size: 1.1rem;
+font-weight: 500;
+}
+.video-placeholder a,
+.tiktok-placeholder a,
+.instagram-placeholder a,
+.twitter-placeholder a {
+display: inline-block;
+padding: 10px 20px;
+background: var(--accent-color);
+color: white;
+text-decoration: none;
+border-radius: 6px;
+font-weight: 500;
+transition: background 0.2s ease;
+}
+.video-placeholder a:hover,
+.tiktok-placeholder a:hover,
+.instagram-placeholder a:hover,
+.twitter-placeholder a:hover {
+background: var(--accent-color-darker);
+}
+@media (max-width: 768px) {
+.video-embed-container {
+margin: 15px -10px;
+border-radius: 8px;
+}
+.youtube-wrapper iframe {
+border-radius: 0;
+}
+.tiktok-embed,
+.instagram-media {
+min-width: 300px;
+max-width: 100%;
+}
+}
+.youtube-embed {
+border-left: 4px solid #FF0000;
+}
+.tiktok-embed {
+border-left: 4px solid #000000;
+}
+.instagram-embed {
+border-left: 4px solid #E4405F;
+}
+.twitter-embed {
+border-left: 4px solid #1DA1F2;
+}
+&lt;/style&gt;
+&lt;table&gt;
+&lt;thead&gt;
+&lt;tr&gt;
+&lt;th&gt;項目&lt;/th&gt;
+&lt;th&gt;データ&lt;/th&gt;
+&lt;/tr&gt;
+&lt;/thead&gt;
+&lt;tbody&gt;
+&lt;tr&gt;
+&lt;td&gt;チャンネル&lt;/td&gt;
+&lt;td&gt;Meychan&lt;/td&gt;
+&lt;/tr&gt;
+&lt;tr&gt;
+&lt;td&gt;視聴数&lt;/td&gt;
+&lt;td&gt;256,914回&lt;/td&gt;
+&lt;/tr&gt;
+&lt;tr&gt;
+&lt;td&gt;いいね&lt;/td&gt;
+&lt;td&gt;21,237&lt;/td&gt;
+&lt;/tr&gt;
+&lt;tr&gt;
+&lt;td&gt;総合ランキング&lt;/td&gt;
+&lt;td&gt;28位&lt;/td&gt;
+&lt;/tr&gt;
+&lt;/tbody&gt;
+&lt;/table&gt;
+&lt;p&gt;&lt;a class="link" href="https://www.youtube.com/watch?v=QTES-Ku-Cb0" target="_blank" rel="noopener"
+&gt;📺 YouTubeで視聴&lt;/a&gt;&lt;/p&gt;
+&lt;h3 id="10位-mei-ミーアイ--𝐈𝐑𝐈𝐒-performance-video"&gt;10位: ME:I (ミーアイ) ⊹ &amp;lsquo;𝐈𝐑𝐈𝐒&amp;rsquo; Performance Video
+&lt;/h3&gt;
+&lt;div class="video-embed-container youtube-embed"&gt;
+&lt;div class="youtube-wrapper"&gt;
+&lt;iframe
+width="560"
+height="315"
+src="https://www.youtube-nocookie.com/embed/3pM6pz-oN_Y?rel=0&amp;modestbranding=1"
+title="動画"
+frameborder="0"
+allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture"
+allowfullscreen
+loading="lazy"&gt;
+&lt;/iframe&gt;
+&lt;/div&gt;
+&lt;/div&gt;
+&lt;style&gt;
+.video-embed-container {
+margin: 20px 0;
+border-radius: 12px;
+overflow: hidden;
+box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+}
+.youtube-wrapper {
+position: relative;
+padding-bottom: 56.25%;
+height: 0;
+overflow: hidden;
+background: #000;
+}
+.youtube-wrapper iframe {
+position: absolute;
+top: 0;
+left: 0;
+width: 100%;
+height: 100%;
+border: 0;
+}
+.tiktok-wrapper {
+display: flex;
+justify-content: center;
+margin: 20px 0;
+}
+.tiktok-embed {
+max-width: 605px;
+min-width: 325px;
+}
+.instagram-wrapper {
+display: flex;
+justify-content: center;
+margin: 20px 0;
+}
+.instagram-media {
+max-width: 540px;
+min-width: 326px;
+}
+.twitter-wrapper {
+display: flex;
+justify-content: center;
+margin: 20px 0;
+}
+.video-placeholder,
+.tiktok-placeholder,
+.instagram-placeholder,
+.twitter-placeholder {
+background: var(--card-background);
+border: 2px dashed var(--card-separator-color);
+border-radius: 12px;
+padding: 30px;
+text-align: center;
+color: var(--card-text-color-main);
+}
+.video-placeholder p,
+.tiktok-placeholder p,
+.instagram-placeholder p,
+.twitter-placeholder p {
+margin-bottom: 15px;
+font-size: 1.1rem;
+font-weight: 500;
+}
+.video-placeholder a,
+.tiktok-placeholder a,
+.instagram-placeholder a,
+.twitter-placeholder a {
+display: inline-block;
+padding: 10px 20px;
+background: var(--accent-color);
+color: white;
+text-decoration: none;
+border-radius: 6px;
+font-weight: 500;
+transition: background 0.2s ease;
+}
+.video-placeholder a:hover,
+.tiktok-placeholder a:hover,
+.instagram-placeholder a:hover,
+.twitter-placeholder a:hover {
+background: var(--accent-color-darker);
+}
+@media (max-width: 768px) {
+.video-embed-container {
+margin: 15px -10px;
+border-radius: 8px;
+}
+.youtube-wrapper iframe {
+border-radius: 0;
+}
+.tiktok-embed,
+.instagram-media {
+min-width: 300px;
+max-width: 100%;
+}
+}
+.youtube-embed {
+border-left: 4px solid #FF0000;
+}
+.tiktok-embed {
+border-left: 4px solid #000000;
+}
+.instagram-embed {
+border-left: 4px solid #E4405F;
+}
+.twitter-embed {
+border-left: 4px solid #1DA1F2;
+}
+&lt;/style&gt;
+&lt;table&gt;
+&lt;thead&gt;
+&lt;tr&gt;
+&lt;th&gt;項目&lt;/th&gt;
+&lt;th&gt;データ&lt;/th&gt;
+&lt;/tr&gt;
+&lt;/thead&gt;
+&lt;tbody&gt;
+&lt;tr&gt;
+&lt;td&gt;チャンネル&lt;/td&gt;
+&lt;td&gt;ME:I&lt;/td&gt;
+&lt;/tr&gt;
+&lt;tr&gt;
+&lt;td&gt;視聴数&lt;/td&gt;
+&lt;td&gt;234,425回&lt;/td&gt;
+&lt;/tr&gt;
+&lt;tr&gt;
+&lt;td&gt;いいね&lt;/td&gt;
+&lt;td&gt;9,407&lt;/td&gt;
+&lt;/tr&gt;
+&lt;tr&gt;
+&lt;td&gt;総合ランキング&lt;/td&gt;
+&lt;td&gt;29位&lt;/td&gt;
+&lt;/tr&gt;
+&lt;/tbody&gt;
+&lt;/table&gt;
+&lt;p&gt;&lt;a class="link" href="https://www.youtube.com/watch?v=3pM6pz-oN_Y" target="_blank" rel="noopener"
+&gt;📺 YouTubeで視聴&lt;/a&gt;&lt;/p&gt;
+&lt;h3 id="11位-竹中雄大---逢いたくていま-performance-videomisia-cover--カバーアルバムdiva-2収録-20270203-release"&gt;11位: 竹中雄大 - 逢いたくていま 【Performance Video】(MISIA cover) / カバーアルバム『DIVA 2』収録 (2027.02.03 Release)
+&lt;/h3&gt;
+&lt;div class="video-embed-container youtube-embed"&gt;
+&lt;div class="youtube-wrapper"&gt;
+&lt;iframe
+width="560"
+height="315"
+src="https://www.youtube-nocookie.com/embed/LY_3h36ChKc?rel=0&amp;modestbranding=1"
+title="動画"
+frameborder="0"
+allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture"
+allowfullscreen
+loading="lazy"&gt;
+&lt;/iframe&gt;
+&lt;/div&gt;
+&lt;/div&gt;
+&lt;style&gt;
+.video-embed-container {
+margin: 20px 0;
+border-radius: 12px;
+overflow: hidden;
+box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+}
+.youtube-wrapper {
+position: relative;
+padding-bottom: 56.25%;
+height: 0;
+overflow: hidden;
+background: #000;
+}
+.youtube-wrapper iframe {
+position: absolute;
+top: 0;
+left: 0;
+width: 100%;
+height: 100%;
+border: 0;
+}
+.tiktok-wrapper {
+display: flex;
+justify-content: center;
+margin: 20px 0;
+}
+.tiktok-embed {
+max-width: 605px;
+min-width: 325px;
+}
+.instagram-wrapper {
+display: flex;
+justify-content: center;
+margin: 20px 0;
+}
+.instagram-media {
+max-width: 540px;
+min-width: 326px;
+}
+.twitter-wrapper {
+display: flex;
+justify-content: center;
+margin: 20px 0;
+}
+.video-placeholder,
+.tiktok-placeholder,
+.instagram-placeholder,
+.twitter-placeholder {
+background: var(--card-background);
+border: 2px dashed var(--card-separator-color);
+border-radius: 12px;
+padding: 30px;
+text-align: center;
+color: var(--card-text-color-main);
+}
+.video-placeholder p,
+.tiktok-placeholder p,
+.instagram-placeholder p,
+.twitter-placeholder p {
+margin-bottom: 15px;
+font-size: 1.1rem;
+font-weight: 500;
+}
+.video-placeholder a,
+.tiktok-placeholder a,
+.instagram-placeholder a,
+.twitter-placeholder a {
+display: inline-block;
+padding: 10px 20px;
+background: var(--accent-color);
+color: white;
+text-decoration: none;
+border-radius: 6px;
+font-weight: 500;
+transition: background 0.2s ease;
+}
+.video-placeholder a:hover,
+.tiktok-placeholder a:hover,
+.instagram-placeholder a:hover,
+.twitter-placeholder a:hover {
+background: var(--accent-color-darker);
+}
+@media (max-width: 768px) {
+.video-embed-container {
+margin: 15px -10px;
+border-radius: 8px;
+}
+.youtube-wrapper iframe {
+border-radius: 0;
+}
+.tiktok-embed,
+.instagram-media {
+min-width: 300px;
+max-width: 100%;
+}
+}
+.youtube-embed {
+border-left: 4px solid #FF0000;
+}
+.tiktok-embed {
+border-left: 4px solid #000000;
+}
+.instagram-embed {
+border-left: 4px solid #E4405F;
+}
+.twitter-embed {
+border-left: 4px solid #1DA1F2;
+}
+&lt;/style&gt;
+&lt;table&gt;
+&lt;thead&gt;
+&lt;tr&gt;
+&lt;th&gt;項目&lt;/th&gt;
+&lt;th&gt;データ&lt;/th&gt;
+&lt;/tr&gt;
+&lt;/thead&gt;
+&lt;tbody&gt;
+&lt;tr&gt;
+&lt;td&gt;チャンネル&lt;/td&gt;
+&lt;td&gt;Yudai Takenaka 竹中雄大&lt;/td&gt;
+&lt;/tr&gt;
+&lt;tr&gt;
+&lt;td&gt;視聴数&lt;/td&gt;
+&lt;td&gt;119,556回&lt;/td&gt;
+&lt;/tr&gt;
+&lt;tr&gt;
+&lt;td&gt;いいね&lt;/td&gt;
+&lt;td&gt;3,735&lt;/td&gt;
+&lt;/tr&gt;
+&lt;tr&gt;
+&lt;td&gt;総合ランキング&lt;/td&gt;
+&lt;td&gt;32位&lt;/td&gt;
+&lt;/tr&gt;
+&lt;/tbody&gt;
+&lt;/table&gt;
+&lt;p&gt;&lt;a class="link" href="https://www.youtube.com/watch?v=LY_3h36ChKc" target="_blank" rel="noopener"
+&gt;📺 YouTubeで視聴&lt;/a&gt;&lt;/p&gt;
+&lt;h3 id="12位-bigger-than-big"&gt;12位: Bigger Than Big
+&lt;/h3&gt;
+&lt;div class="video-embed-container youtube-embed"&gt;
+&lt;div class="youtube-wrapper"&gt;
+&lt;iframe
+width="560"
+height="315"
+src="https://www.youtube-nocookie.com/embed/1lLQY7MNX5M?rel=0&amp;modestbranding=1"
+title="動画"
+frameborder="0"
+allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture"
+allowfullscreen
+loading="lazy"&gt;
+&lt;/iframe&gt;
+&lt;/div&gt;
+&lt;/div&gt;
+&lt;style&gt;
+.video-embed-container {
+margin: 20px 0;
+border-radius: 12px;
+overflow: hidden;
+box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+}
+.youtube-wrapper {
+position: relative;
+padding-bottom: 56.25%;
+height: 0;
+overflow: hidden;
+background: #000;
+}
+.youtube-wrapper iframe {
+position: absolute;
+top: 0;
+left: 0;
+width: 100%;
+height: 100%;
+border: 0;
+}
+.tiktok-wrapper {
+display: flex;
+justify-content: center;
+margin: 20px 0;
+}
+.tiktok-embed {
+max-width: 605px;
+min-width: 325px;
+}
+.instagram-wrapper {
+display: flex;
+justify-content: center;
+margin: 20px 0;
+}
+.instagram-media {
+max-width: 540px;
+min-width: 326px;
+}
+.twitter-wrapper {
+display: flex;
+justify-content: center;
+margin: 20px 0;
+}
+.video-placeholder,
+.tiktok-placeholder,
+.instagram-placeholder,
+.twitter-placeholder {
+background: var(--card-background);
+border: 2px dashed var(--card-separator-color);
+border-radius: 12px;
+padding: 30px;
+text-align: center;
+color: var(--card-text-color-main);
+}
+.video-placeholder p,
+.tiktok-placeholder p,
+.instagram-placeholder p,
+.twitter-placeholder p {
+margin-bottom: 15px;
+font-size: 1.1rem;
+font-weight: 500;
+}
+.video-placeholder a,
+.tiktok-placeholder a,
+.instagram-placeholder a,
+.twitter-placeholder a {
+display: inline-block;
+padding: 10px 20px;
+background: var(--accent-color);
+color: white;
+text-decoration: none;
+border-radius: 6px;
+font-weight: 500;
+transition: background 0.2s ease;
+}
+.video-placeholder a:hover,
+.tiktok-placeholder a:hover,
+.instagram-placeholder a:hover,
+.twitter-placeholder a:hover {
+background: var(--accent-color-darker);
+}
+@media (max-width: 768px) {
+.video-embed-container {
+margin: 15px -10px;
+border-radius: 8px;
+}
+.youtube-wrapper iframe {
+border-radius: 0;
+}
+.tiktok-embed,
+.instagram-media {
+min-width: 300px;
+max-width: 100%;
+}
+}
+.youtube-embed {
+border-left: 4px solid #FF0000;
+}
+.tiktok-embed {
+border-left: 4px solid #000000;
+}
+.instagram-embed {
+border-left: 4px solid #E4405F;
+}
+.twitter-embed {
+border-left: 4px solid #1DA1F2;
+}
+&lt;/style&gt;
+&lt;table&gt;
+&lt;thead&gt;
+&lt;tr&gt;
+&lt;th&gt;項目&lt;/th&gt;
+&lt;th&gt;データ&lt;/th&gt;
+&lt;/tr&gt;
+&lt;/thead&gt;
+&lt;tbody&gt;
+&lt;tr&gt;
+&lt;td&gt;チャンネル&lt;/td&gt;
+&lt;td&gt;Awich - Topic&lt;/td&gt;
+&lt;/tr&gt;
+&lt;tr&gt;
+&lt;td&gt;視聴数&lt;/td&gt;
+&lt;td&gt;120,680回&lt;/td&gt;
+&lt;/tr&gt;
+&lt;tr&gt;
+&lt;td&gt;いいね&lt;/td&gt;
+&lt;td&gt;2,429&lt;/td&gt;
+&lt;/tr&gt;
+&lt;tr&gt;
+&lt;td&gt;総合ランキング&lt;/td&gt;
+&lt;td&gt;33位&lt;/td&gt;
+&lt;/tr&gt;
+&lt;/tbody&gt;
+&lt;/table&gt;
+&lt;p&gt;&lt;a class="link" href="https://www.youtube.com/watch?v=1lLQY7MNX5M" target="_blank" rel="noopener"
+&gt;📺 YouTubeで視聴&lt;/a&gt;&lt;/p&gt;
+&lt;h3 id="13位-milet-special-xmas-live"&gt;13位: milet Special Xmas Live
+&lt;/h3&gt;
+&lt;div class="video-embed-container youtube-embed"&gt;
+&lt;div class="youtube-wrapper"&gt;
+&lt;iframe
+width="560"
+height="315"
+src="https://www.youtube-nocookie.com/embed/7utAHvsq0t4?rel=0&amp;modestbranding=1"
+title="動画"
+frameborder="0"
+allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture"
+allowfullscreen
+loading="lazy"&gt;
+&lt;/iframe&gt;
+&lt;/div&gt;
+&lt;/div&gt;
+&lt;style&gt;
+.video-embed-container {
+margin: 20px 0;
+border-radius: 12px;
+overflow: hidden;
+box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+}
+.youtube-wrapper {
+position: relative;
+padding-bottom: 56.25%;
+height: 0;
+overflow: hidden;
+background: #000;
+}
+.youtube-wrapper iframe {
+position: absolute;
+top: 0;
+left: 0;
+width: 100%;
+height: 100%;
+border: 0;
+}
+.tiktok-wrapper {
+display: flex;
+justify-content: center;
+margin: 20px 0;
+}
+.tiktok-embed {
+max-width: 605px;
+min-width: 325px;
+}
+.instagram-wrapper {
+display: flex;
+justify-content: center;
+margin: 20px 0;
+}
+.instagram-media {
+max-width: 540px;
+min-width: 326px;
+}
+.twitter-wrapper {
+display: flex;
+justify-content: center;
+margin: 20px 0;
+}
+.video-placeholder,
+.tiktok-placeholder,
+.instagram-placeholder,
+.twitter-placeholder {
+background: var(--card-background);
+border: 2px dashed var(--card-separator-color);
+border-radius: 12px;
+padding: 30px;
+text-align: center;
+color: var(--card-text-color-main);
+}
+.video-placeholder p,
+.tiktok-placeholder p,
+.instagram-placeholder p,
+.twitter-placeholder p {
+margin-bottom: 15px;
+font-size: 1.1rem;
+font-weight: 500;
+}
+.video-placeholder a,
+.tiktok-placeholder a,
+.instagram-placeholder a,
+.twitter-placeholder a {
+display: inline-block;
+padding: 10px 20px;
+background: var(--accent-color);
+color: white;
+text-decoration: none;
+border-radius: 6px;
+font-weight: 500;
+transition: background 0.2s ease;
+}
+.video-placeholder a:hover,
+.tiktok-placeholder a:hover,
+.instagram-placeholder a:hover,
+.twitter-placeholder a:hover {
+background: var(--accent-color-darker);
+}
+@media (max-width: 768px) {
+.video-embed-container {
+margin: 15px -10px;
+border-radius: 8px;
+}
+.youtube-wrapper iframe {
+border-radius: 0;
+}
+.tiktok-embed,
+.instagram-media {
+min-width: 300px;
+max-width: 100%;
+}
+}
+.youtube-embed {
+border-left: 4px solid #FF0000;
+}
+.tiktok-embed {
+border-left: 4px solid #000000;
+}
+.instagram-embed {
+border-left: 4px solid #E4405F;
+}
+.twitter-embed {
+border-left: 4px solid #1DA1F2;
+}
+&lt;/style&gt;
+&lt;table&gt;
+&lt;thead&gt;
+&lt;tr&gt;
+&lt;th&gt;項目&lt;/th&gt;
+&lt;th&gt;データ&lt;/th&gt;
+&lt;/tr&gt;
+&lt;/thead&gt;
+&lt;tbody&gt;
+&lt;tr&gt;
+&lt;td&gt;チャンネル&lt;/td&gt;
+&lt;td&gt;milet Official YouTube Channel&lt;/td&gt;
+&lt;/tr&gt;
+&lt;tr&gt;
+&lt;td&gt;視聴数&lt;/td&gt;
+&lt;td&gt;74,095回&lt;/td&gt;
+&lt;/tr&gt;
+&lt;tr&gt;
+&lt;td&gt;いいね&lt;/td&gt;
+&lt;td&gt;3,754&lt;/td&gt;
+&lt;/tr&gt;
+&lt;tr&gt;
+&lt;td&gt;総合ランキング&lt;/td&gt;
+&lt;td&gt;34位&lt;/td&gt;
+&lt;/tr&gt;
+&lt;/tbody&gt;
+&lt;/table&gt;
+&lt;p&gt;&lt;a class="link" href="https://www.youtube.com/watch?v=7utAHvsq0t4" target="_blank" rel="noopener"
+&gt;📺 YouTubeで視聴&lt;/a&gt;&lt;/p&gt;
+&lt;h3 id="14位-ザクロマニヨンズジョニーエスプレッソ"&gt;14位: ザ・クロマニヨンズ『ジョニー・エスプレッソ』
+&lt;/h3&gt;
+&lt;div class="video-embed-container youtube-embed"&gt;
+&lt;div class="youtube-wrapper"&gt;
+&lt;iframe
+width="560"
+height="315"
+src="https://www.youtube-nocookie.com/embed/SNZhvTRPUDw?rel=0&amp;modestbranding=1"
+title="動画"
+frameborder="0"
+allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture"
+allowfullscreen
+loading="lazy"&gt;
+&lt;/iframe&gt;
+&lt;/div&gt;
+&lt;/div&gt;
+&lt;style&gt;
+.video-embed-container {
+margin: 20px 0;
+border-radius: 12px;
+overflow: hidden;
+box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+}
+.youtube-wrapper {
+position: relative;
+padding-bottom: 56.25%;
+height: 0;
+overflow: hidden;
+background: #000;
+}
+.youtube-wrapper iframe {
+position: absolute;
+top: 0;
+left: 0;
+width: 100%;
+height: 100%;
+border: 0;
+}
+.tiktok-wrapper {
+display: flex;
+justify-content: center;
+margin: 20px 0;
+}
+.tiktok-embed {
+max-width: 605px;
+min-width: 325px;
+}
+.instagram-wrapper {
+display: flex;
+justify-content: center;
+margin: 20px 0;
+}
+.instagram-media {
+max-width: 540px;
+min-width: 326px;
+}
+.twitter-wrapper {
+display: flex;
+justify-content: center;
+margin: 20px 0;
+}
+.video-placeholder,
+.tiktok-placeholder,
+.instagram-placeholder,
+.twitter-placeholder {
+background: var(--card-background);
+border: 2px dashed var(--card-separator-color);
+border-radius: 12px;
+padding: 30px;
+text-align: center;
+color: var(--card-text-color-main);
+}
+.video-placeholder p,
+.tiktok-placeholder p,
+.instagram-placeholder p,
+.twitter-placeholder p {
+margin-bottom: 15px;
+font-size: 1.1rem;
+font-weight: 500;
+}
+.video-placeholder a,
+.tiktok-placeholder a,
+.instagram-placeholder a,
+.twitter-placeholder a {
+display: inline-block;
+padding: 10px 20px;
+background: var(--accent-color);
+color: white;
+text-decoration: none;
+border-radius: 6px;
+font-weight: 500;
+transition: background 0.2s ease;
+}
+.video-placeholder a:hover,
+.tiktok-placeholder a:hover,
+.instagram-placeholder a:hover,
+.twitter-placeholder a:hover {
+background: var(--accent-color-darker);
+}
+@media (max-width: 768px) {
+.video-embed-container {
+margin: 15px -10px;
+border-radius: 8px;
+}
+.youtube-wrapper iframe {
+border-radius: 0;
+}
+.tiktok-embed,
+.instagram-media {
+min-width: 300px;
+max-width: 100%;
+}
+}
+.youtube-embed {
+border-left: 4px solid #FF0000;
+}
+.tiktok-embed {
+border-left: 4px solid #000000;
+}
+.instagram-embed {
+border-left: 4px solid #E4405F;
+}
+.twitter-embed {
+border-left: 4px solid #1DA1F2;
+}
+&lt;/style&gt;
+&lt;table&gt;
+&lt;thead&gt;
+&lt;tr&gt;
+&lt;th&gt;項目&lt;/th&gt;
+&lt;th&gt;データ&lt;/th&gt;
+&lt;/tr&gt;
+&lt;/thead&gt;
+&lt;tbody&gt;
+&lt;tr&gt;
+&lt;td&gt;チャンネル&lt;/td&gt;
+&lt;td&gt;ザ・クロマニヨンズ Official YouTube Channel&lt;/td&gt;
+&lt;/tr&gt;
+&lt;tr&gt;
+&lt;td&gt;視聴数&lt;/td&gt;
+&lt;td&gt;85,910回&lt;/td&gt;
+&lt;/tr&gt;
+&lt;tr&gt;
+&lt;td&gt;いいね&lt;/td&gt;
+&lt;td&gt;1,548&lt;/td&gt;
+&lt;/tr&gt;
+&lt;tr&gt;
+&lt;td&gt;総合ランキング&lt;/td&gt;
+&lt;td&gt;35位&lt;/td&gt;
+&lt;/tr&gt;
+&lt;/tbody&gt;
+&lt;/table&gt;
+&lt;p&gt;&lt;a class="link" href="https://www.youtube.com/watch?v=SNZhvTRPUDw" target="_blank" rel="noopener"
+&gt;📺 YouTubeで視聴&lt;/a&gt;&lt;/p&gt;
+&lt;h3 id="15位-icex千田波空斗--ヨルシカただ君に晴れ歌ってみた"&gt;15位: ICEx(千田波空斗) ヨルシカ/ただ君に晴れ　歌ってみた
+&lt;/h3&gt;
+&lt;div class="video-embed-container youtube-embed"&gt;
+&lt;div class="youtube-wrapper"&gt;
+&lt;iframe
+width="560"
+height="315"
+src="https://www.youtube-nocookie.com/embed/lWM3WPUR5w0?rel=0&amp;modestbranding=1"
+title="動画"
+frameborder="0"
+allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture"
+allowfullscreen
+loading="lazy"&gt;
+&lt;/iframe&gt;
+&lt;/div&gt;
+&lt;/div&gt;
+&lt;style&gt;
+.video-embed-container {
+margin: 20px 0;
+border-radius: 12px;
+overflow: hidden;
+box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+}
+.youtube-wrapper {
+position: relative;
+padding-bottom: 56.25%;
+height: 0;
+overflow: hidden;
+background: #000;
+}
+.youtube-wrapper iframe {
+position: absolute;
+top: 0;
+left: 0;
+width: 100%;
+height: 100%;
+border: 0;
+}
+.tiktok-wrapper {
+display: flex;
+justify-content: center;
+margin: 20px 0;
+}
+.tiktok-embed {
+max-width: 605px;
+min-width: 325px;
+}
+.instagram-wrapper {
+display: flex;
+justify-content: center;
+margin: 20px 0;
+}
+.instagram-media {
+max-width: 540px;
+min-width: 326px;
+}
+.twitter-wrapper {
+display: flex;
+justify-content: center;
+margin: 20px 0;
+}
+.video-placeholder,
+.tiktok-placeholder,
+.instagram-placeholder,
+.twitter-placeholder {
+background: var(--card-background);
+border: 2px dashed var(--card-separator-color);
+border-radius: 12px;
+padding: 30px;
+text-align: center;
+color: var(--card-text-color-main);
+}
+.video-placeholder p,
+.tiktok-placeholder p,
+.instagram-placeholder p,
+.twitter-placeholder p {
+margin-bottom: 15px;
+font-size: 1.1rem;
+font-weight: 500;
+}
+.video-placeholder a,
+.tiktok-placeholder a,
+.instagram-placeholder a,
+.twitter-placeholder a {
+display: inline-block;
+padding: 10px 20px;
+background: var(--accent-color);
+color: white;
+text-decoration: none;
+border-radius: 6px;
+font-weight: 500;
+transition: background 0.2s ease;
+}
+.video-placeholder a:hover,
+.tiktok-placeholder a:hover,
+.instagram-placeholder a:hover,
+.twitter-placeholder a:hover {
+background: var(--accent-color-darker);
+}
+@media (max-width: 768px) {
+.video-embed-container {
+margin: 15px -10px;
+border-radius: 8px;
+}
+.youtube-wrapper iframe {
+border-radius: 0;
+}
+.tiktok-embed,
+.instagram-media {
+min-width: 300px;
+max-width: 100%;
+}
+}
+.youtube-embed {
+border-left: 4px solid #FF0000;
+}
+.tiktok-embed {
+border-left: 4px solid #000000;
+}
+.instagram-embed {
+border-left: 4px solid #E4405F;
+}
+.twitter-embed {
+border-left: 4px solid #1DA1F2;
+}
+&lt;/style&gt;
+&lt;table&gt;
+&lt;thead&gt;
+&lt;tr&gt;
+&lt;th&gt;項目&lt;/th&gt;
+&lt;th&gt;データ&lt;/th&gt;
+&lt;/tr&gt;
+&lt;/thead&gt;
+&lt;tbody&gt;
+&lt;tr&gt;
+&lt;td&gt;チャンネル&lt;/td&gt;
+&lt;td&gt;ICEx&lt;/td&gt;
+&lt;/tr&gt;
+&lt;tr&gt;
+&lt;td&gt;視聴数&lt;/td&gt;
+&lt;td&gt;66,050回&lt;/td&gt;
+&lt;/tr&gt;
+&lt;tr&gt;
+&lt;td&gt;いいね&lt;/td&gt;
+&lt;td&gt;6,019&lt;/td&gt;
+&lt;/tr&gt;
+&lt;tr&gt;
+&lt;td&gt;総合ランキング&lt;/td&gt;
+&lt;td&gt;36位&lt;/td&gt;
+&lt;/tr&gt;
+&lt;/tbody&gt;
+&lt;/table&gt;
+&lt;p&gt;&lt;a class="link" href="https://www.youtube.com/watch?v=lWM3WPUR5w0" target="_blank" rel="noopener"
+&gt;📺 YouTubeで視聴&lt;/a&gt;&lt;/p&gt;
+&lt;h3 id="16位-𝐏𝐋𝐀𝐍𝐉-originalhomie-daisuki-teaser2--keigo"&gt;16位: [𝐏𝐋𝐀𝐍𝐉] ORIGINAL：&amp;lsquo;Homie Daisuki&amp;rsquo; Teaser2 – KEIGO
+&lt;/h3&gt;
+&lt;div class="video-embed-container youtube-embed"&gt;
+&lt;div class="youtube-wrapper"&gt;
+&lt;iframe
+width="560"
+height="315"
+src="https://www.youtube-nocookie.com/embed/1xAsRJQdKPU?rel=0&amp;modestbranding=1"
+title="動画"
+frameborder="0"
+allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture"
+allowfullscreen
+loading="lazy"&gt;
+&lt;/iframe&gt;
+&lt;/div&gt;
+&lt;/div&gt;
+&lt;style&gt;
+.video-embed-container {
+margin: 20px 0;
+border-radius: 12px;
+overflow: hidden;
+box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+}
+.youtube-wrapper {
+position: relative;
+padding-bottom: 56.25%;
+height: 0;
+overflow: hidden;
+background: #000;
+}
+.youtube-wrapper iframe {
+position: absolute;
+top: 0;
+left: 0;
+width: 100%;
+height: 100%;
+border: 0;
+}
+.tiktok-wrapper {
+display: flex;
+justify-content: center;
+margin: 20px 0;
+}
+.tiktok-embed {
+max-width: 605px;
+min-width: 325px;
+}
+.instagram-wrapper {
+display: flex;
+justify-content: center;
+margin: 20px 0;
+}
+.instagram-media {
+max-width: 540px;
+min-width: 326px;
+}
+.twitter-wrapper {
+display: flex;
+justify-content: center;
+margin: 20px 0;
+}
+.video-placeholder,
+.tiktok-placeholder,
+.instagram-placeholder,
+.twitter-placeholder {
+background: var(--card-background);
+border: 2px dashed var(--card-separator-color);
+border-radius: 12px;
+padding: 30px;
+text-align: center;
+color: var(--card-text-color-main);
+}
+.video-placeholder p,
+.tiktok-placeholder p,
+.instagram-placeholder p,
+.twitter-placeholder p {
+margin-bottom: 15px;
+font-size: 1.1rem;
+font-weight: 500;
+}
+.video-placeholder a,
+.tiktok-placeholder a,
+.instagram-placeholder a,
+.twitter-placeholder a {
+display: inline-block;
+padding: 10px 20px;
+background: var(--accent-color);
+color: white;
+text-decoration: none;
+border-radius: 6px;
+font-weight: 500;
+transition: background 0.2s ease;
+}
+.video-placeholder a:hover,
+.tiktok-placeholder a:hover,
+.instagram-placeholder a:hover,
+.twitter-placeholder a:hover {
+background: var(--accent-color-darker);
+}
+@media (max-width: 768px) {
+.video-embed-container {
+margin: 15px -10px;
+border-radius: 8px;
+}
+.youtube-wrapper iframe {
+border-radius: 0;
+}
+.tiktok-embed,
+.instagram-media {
+min-width: 300px;
+max-width: 100%;
+}
+}
+.youtube-embed {
+border-left: 4px solid #FF0000;
+}
+.tiktok-embed {
+border-left: 4px solid #000000;
+}
+.instagram-embed {
+border-left: 4px solid #E4405F;
+}
+.twitter-embed {
+border-left: 4px solid #1DA1F2;
+}
+&lt;/style&gt;
+&lt;table&gt;
+&lt;thead&gt;
+&lt;tr&gt;
+&lt;th&gt;項目&lt;/th&gt;
+&lt;th&gt;データ&lt;/th&gt;
+&lt;/tr&gt;
+&lt;/thead&gt;
+&lt;tbody&gt;
+&lt;tr&gt;
+&lt;td&gt;チャンネル&lt;/td&gt;
+&lt;td&gt;JO1&lt;/td&gt;
+&lt;/tr&gt;
+&lt;tr&gt;
+&lt;td&gt;視聴数&lt;/td&gt;
+&lt;td&gt;32,924回&lt;/td&gt;
+&lt;/tr&gt;
+&lt;tr&gt;
+&lt;td&gt;いいね&lt;/td&gt;
+&lt;td&gt;2,647&lt;/td&gt;
+&lt;/tr&gt;
+&lt;tr&gt;
+&lt;td&gt;総合ランキング&lt;/td&gt;
+&lt;td&gt;38位&lt;/td&gt;
+&lt;/tr&gt;
+&lt;/tbody&gt;
+&lt;/table&gt;
+&lt;p&gt;&lt;a class="link" href="https://www.youtube.com/watch?v=1xAsRJQdKPU" target="_blank" rel="noopener"
+&gt;📺 YouTubeで視聴&lt;/a&gt;&lt;/p&gt;
+&lt;h3 id="17位-スノードーム"&gt;17位: スノードーム
+&lt;/h3&gt;
+&lt;div class="video-embed-container youtube-embed"&gt;
+&lt;div class="youtube-wrapper"&gt;
+&lt;iframe
+width="560"
+height="315"
+src="https://www.youtube-nocookie.com/embed/TybKFqdYtkg?rel=0&amp;modestbranding=1"
+title="動画"
+frameborder="0"
+allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture"
+allowfullscreen
+loading="lazy"&gt;
+&lt;/iframe&gt;
+&lt;/div&gt;
+&lt;/div&gt;
+&lt;style&gt;
+.video-embed-container {
+margin: 20px 0;
+border-radius: 12px;
+overflow: hidden;
+box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+}
+.youtube-wrapper {
+position: relative;
+padding-bottom: 56.25%;
+height: 0;
+overflow: hidden;
+background: #000;
+}
+.youtube-wrapper iframe {
+position: absolute;
+top: 0;
+left: 0;
+width: 100%;
+height: 100%;
+border: 0;
+}
+.tiktok-wrapper {
+display: flex;
+justify-content: center;
+margin: 20px 0;
+}
+.tiktok-embed {
+max-width: 605px;
+min-width: 325px;
+}
+.instagram-wrapper {
+display: flex;
+justify-content: center;
+margin: 20px 0;
+}
+.instagram-media {
+max-width: 540px;
+min-width: 326px;
+}
+.twitter-wrapper {
+display: flex;
+justify-content: center;
+margin: 20px 0;
+}
+.video-placeholder,
+.tiktok-placeholder,
+.instagram-placeholder,
+.twitter-placeholder {
+background: var(--card-background);
+border: 2px dashed var(--card-separator-color);
+border-radius: 12px;
+padding: 30px;
+text-align: center;
+color: var(--card-text-color-main);
+}
+.video-placeholder p,
+.tiktok-placeholder p,
+.instagram-placeholder p,
+.twitter-placeholder p {
+margin-bottom: 15px;
+font-size: 1.1rem;
+font-weight: 500;
+}
+.video-placeholder a,
+.tiktok-placeholder a,
+.instagram-placeholder a,
+.twitter-placeholder a {
+display: inline-block;
+padding: 10px 20px;
+background: var(--accent-color);
+color: white;
+text-decoration: none;
+border-radius: 6px;
+font-weight: 500;
+transition: background 0.2s ease;
+}
+.video-placeholder a:hover,
+.tiktok-placeholder a:hover,
+.instagram-placeholder a:hover,
+.twitter-placeholder a:hover {
+background: var(--accent-color-darker);
+}
+@media (max-width: 768px) {
+.video-embed-container {
+margin: 15px -10px;
+border-radius: 8px;
+}
+.youtube-wrapper iframe {
+border-radius: 0;
+}
+.tiktok-embed,
+.instagram-media {
+min-width: 300px;
+max-width: 100%;
+}
+}
+.youtube-embed {
+border-left: 4px solid #FF0000;
+}
+.tiktok-embed {
+border-left: 4px solid #000000;
+}
+.instagram-embed {
+border-left: 4px solid #E4405F;
+}
+.twitter-embed {
+border-left: 4px solid #1DA1F2;
+}
+&lt;/style&gt;
+&lt;table&gt;
+&lt;thead&gt;
+&lt;tr&gt;
+&lt;th&gt;項目&lt;/th&gt;
+&lt;th&gt;データ&lt;/th&gt;
+&lt;/tr&gt;
+&lt;/thead&gt;
+&lt;tbody&gt;
+&lt;tr&gt;
+&lt;td&gt;チャンネル&lt;/td&gt;
+&lt;td&gt;UVERworld - Topic&lt;/td&gt;
+&lt;/tr&gt;
+&lt;tr&gt;
+&lt;td&gt;視聴数&lt;/td&gt;
+&lt;td&gt;71,445回&lt;/td&gt;
+&lt;/tr&gt;
+&lt;tr&gt;
+&lt;td&gt;いいね&lt;/td&gt;
+&lt;td&gt;1,321&lt;/td&gt;
+&lt;/tr&gt;
+&lt;tr&gt;
+&lt;td&gt;総合ランキング&lt;/td&gt;
+&lt;td&gt;39位&lt;/td&gt;
+&lt;/tr&gt;
+&lt;/tbody&gt;
+&lt;/table&gt;
+&lt;p&gt;&lt;a class="link" href="https://www.youtube.com/watch?v=TybKFqdYtkg" target="_blank" rel="noopener"
+&gt;📺 YouTubeで視聴&lt;/a&gt;&lt;/p&gt;
+&lt;h3 id="18位-虹"&gt;18位: 虹
+&lt;/h3&gt;
+&lt;div class="video-embed-container youtube-embed"&gt;
+&lt;div class="youtube-wrapper"&gt;
+&lt;iframe
+width="560"
+height="315"
+src="https://www.youtube-nocookie.com/embed/_gSOxvXdK-M?rel=0&amp;modestbranding=1"
+title="動画"
+frameborder="0"
+allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture"
+allowfullscreen
+loading="lazy"&gt;
+&lt;/iframe&gt;
+&lt;/div&gt;
+&lt;/div&gt;
+&lt;style&gt;
+.video-embed-container {
+margin: 20px 0;
+border-radius: 12px;
+overflow: hidden;
+box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+}
+.youtube-wrapper {
+position: relative;
+padding-bottom: 56.25%;
+height: 0;
+overflow: hidden;
+background: #000;
+}
+.youtube-wrapper iframe {
+position: absolute;
+top: 0;
+left: 0;
+width: 100%;
+height: 100%;
+border: 0;
+}
+.tiktok-wrapper {
+display: flex;
+justify-content: center;
+margin: 20px 0;
+}
+.tiktok-embed {
+max-width: 605px;
+min-width: 325px;
+}
+.instagram-wrapper {
+display: flex;
+justify-content: center;
+margin: 20px 0;
+}
+.instagram-media {
+max-width: 540px;
+min-width: 326px;
+}
+.twitter-wrapper {
+display: flex;
+justify-content: center;
+margin: 20px 0;
+}
+.video-placeholder,
+.tiktok-placeholder,
+.instagram-placeholder,
+.twitter-placeholder {
+background: var(--card-background);
+border: 2px dashed var(--card-separator-color);
+border-radius: 12px;
+padding: 30px;
+text-align: center;
+color: var(--card-text-color-main);
+}
+.video-placeholder p,
+.tiktok-placeholder p,
+.instagram-placeholder p,
+.twitter-placeholder p {
+margin-bottom: 15px;
+font-size: 1.1rem;
+font-weight: 500;
+}
+.video-placeholder a,
+.tiktok-placeholder a,
+.instagram-placeholder a,
+.twitter-placeholder a {
+display: inline-block;
+padding: 10px 20px;
+background: var(--accent-color);
+color: white;
+text-decoration: none;
+border-radius: 6px;
+font-weight: 500;
+transition: background 0.2s ease;
+}
+.video-placeholder a:hover,
+.tiktok-placeholder a:hover,
+.instagram-placeholder a:hover,
+.twitter-placeholder a:hover {
+background: var(--accent-color-darker);
+}
+@media (max-width: 768px) {
+.video-embed-container {
+margin: 15px -10px;
+border-radius: 8px;
+}
+.youtube-wrapper iframe {
+border-radius: 0;
+}
+.tiktok-embed,
+.instagram-media {
+min-width: 300px;
+max-width: 100%;
+}
+}
+.youtube-embed {
+border-left: 4px solid #FF0000;
+}
+.tiktok-embed {
+border-left: 4px solid #000000;
+}
+.instagram-embed {
+border-left: 4px solid #E4405F;
+}
+.twitter-embed {
+border-left: 4px solid #1DA1F2;
+}
+&lt;/style&gt;
+&lt;table&gt;
+&lt;thead&gt;
+&lt;tr&gt;
+&lt;th&gt;項目&lt;/th&gt;
+&lt;th&gt;データ&lt;/th&gt;
+&lt;/tr&gt;
+&lt;/thead&gt;
+&lt;tbody&gt;
+&lt;tr&gt;
+&lt;td&gt;チャンネル&lt;/td&gt;
+&lt;td&gt;Kazunari Ninomiya - Topic&lt;/td&gt;
+&lt;/tr&gt;
+&lt;tr&gt;
+&lt;td&gt;視聴数&lt;/td&gt;
+&lt;td&gt;47,738回&lt;/td&gt;
+&lt;/tr&gt;
+&lt;tr&gt;
+&lt;td&gt;いいね&lt;/td&gt;
+&lt;td&gt;1,532&lt;/td&gt;
+&lt;/tr&gt;
+&lt;tr&gt;
+&lt;td&gt;総合ランキング&lt;/td&gt;
+&lt;td&gt;41位&lt;/td&gt;
+&lt;/tr&gt;
+&lt;/tbody&gt;
+&lt;/table&gt;
+&lt;p&gt;&lt;a class="link" href="https://www.youtube.com/watch?v=_gSOxvXdK-M" target="_blank" rel="noopener"
+&gt;📺 YouTubeで視聴&lt;/a&gt;&lt;/p&gt;
+&lt;h3 id="19位-orange-juice"&gt;19位: Orange juice
+&lt;/h3&gt;
+&lt;div class="video-embed-container youtube-embed"&gt;
+&lt;div class="youtube-wrapper"&gt;
+&lt;iframe
+width="560"
+height="315"
+src="https://www.youtube-nocookie.com/embed/4oHmMltnqYc?rel=0&amp;modestbranding=1"
+title="動画"
+frameborder="0"
+allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture"
+allowfullscreen
+loading="lazy"&gt;
+&lt;/iframe&gt;
+&lt;/div&gt;
+&lt;/div&gt;
+&lt;style&gt;
+.video-embed-container {
+margin: 20px 0;
+border-radius: 12px;
+overflow: hidden;
+box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+}
+.youtube-wrapper {
+position: relative;
+padding-bottom: 56.25%;
+height: 0;
+overflow: hidden;
+background: #000;
+}
+.youtube-wrapper iframe {
+position: absolute;
+top: 0;
+left: 0;
+width: 100%;
+height: 100%;
+border: 0;
+}
+.tiktok-wrapper {
+display: flex;
+justify-content: center;
+margin: 20px 0;
+}
+.tiktok-embed {
+max-width: 605px;
+min-width: 325px;
+}
+.instagram-wrapper {
+display: flex;
+justify-content: center;
+margin: 20px 0;
+}
+.instagram-media {
+max-width: 540px;
+min-width: 326px;
+}
+.twitter-wrapper {
+display: flex;
+justify-content: center;
+margin: 20px 0;
+}
+.video-placeholder,
+.tiktok-placeholder,
+.instagram-placeholder,
+.twitter-placeholder {
+background: var(--card-background);
+border: 2px dashed var(--card-separator-color);
+border-radius: 12px;
+padding: 30px;
+text-align: center;
+color: var(--card-text-color-main);
+}
+.video-placeholder p,
+.tiktok-placeholder p,
+.instagram-placeholder p,
+.twitter-placeholder p {
+margin-bottom: 15px;
+font-size: 1.1rem;
+font-weight: 500;
+}
+.video-placeholder a,
+.tiktok-placeholder a,
+.instagram-placeholder a,
+.twitter-placeholder a {
+display: inline-block;
+padding: 10px 20px;
+background: var(--accent-color);
+color: white;
+text-decoration: none;
+border-radius: 6px;
+font-weight: 500;
+transition: background 0.2s ease;
+}
+.video-placeholder a:hover,
+.tiktok-placeholder a:hover,
+.instagram-placeholder a:hover,
+.twitter-placeholder a:hover {
+background: var(--accent-color-darker);
+}
+@media (max-width: 768px) {
+.video-embed-container {
+margin: 15px -10px;
+border-radius: 8px;
+}
+.youtube-wrapper iframe {
+border-radius: 0;
+}
+.tiktok-embed,
+.instagram-media {
+min-width: 300px;
+max-width: 100%;
+}
+}
+.youtube-embed {
+border-left: 4px solid #FF0000;
+}
+.tiktok-embed {
+border-left: 4px solid #000000;
+}
+.instagram-embed {
+border-left: 4px solid #E4405F;
+}
+.twitter-embed {
+border-left: 4px solid #1DA1F2;
+}
+&lt;/style&gt;
+&lt;table&gt;
+&lt;thead&gt;
+&lt;tr&gt;
+&lt;th&gt;項目&lt;/th&gt;
+&lt;th&gt;データ&lt;/th&gt;
+&lt;/tr&gt;
+&lt;/thead&gt;
+&lt;tbody&gt;
+&lt;tr&gt;
+&lt;td&gt;チャンネル&lt;/td&gt;
+&lt;td&gt;aimyon - Topic&lt;/td&gt;
+&lt;/tr&gt;
+&lt;tr&gt;
+&lt;td&gt;視聴数&lt;/td&gt;
+&lt;td&gt;51,354回&lt;/td&gt;
+&lt;/tr&gt;
+&lt;tr&gt;
+&lt;td&gt;いいね&lt;/td&gt;
+&lt;td&gt;1,147&lt;/td&gt;
+&lt;/tr&gt;
+&lt;tr&gt;
+&lt;td&gt;総合ランキング&lt;/td&gt;
+&lt;td&gt;42位&lt;/td&gt;
+&lt;/tr&gt;
+&lt;/tbody&gt;
+&lt;/table&gt;
+&lt;p&gt;&lt;a class="link" href="https://www.youtube.com/watch?v=4oHmMltnqYc" target="_blank" rel="noopener"
+&gt;📺 YouTubeで視聴&lt;/a&gt;&lt;/p&gt;
+&lt;h3 id="20位-dispel"&gt;20位: Dispel
+&lt;/h3&gt;
+&lt;div class="video-embed-container youtube-embed"&gt;
+&lt;div class="youtube-wrapper"&gt;
+&lt;iframe
+width="560"
+height="315"
+src="https://www.youtube-nocookie.com/embed/DoC-Mpi7pLI?rel=0&amp;modestbranding=1"
+title="動画"
+frameborder="0"
+allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture"
+allowfullscreen
+loading="lazy"&gt;
+&lt;/iframe&gt;
+&lt;/div&gt;
+&lt;/div&gt;
+&lt;style&gt;
+.video-embed-container {
+margin: 20px 0;
+border-radius: 12px;
+overflow: hidden;
+box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+}
+.youtube-wrapper {
+position: relative;
+padding-bottom: 56.25%;
+height: 0;
+overflow: hidden;
+background: #000;
+}
+.youtube-wrapper iframe {
+position: absolute;
+top: 0;
+left: 0;
+width: 100%;
+height: 100%;
+border: 0;
+}
+.tiktok-wrapper {
+display: flex;
+justify-content: center;
+margin: 20px 0;
+}
+.tiktok-embed {
+max-width: 605px;
+min-width: 325px;
+}
+.instagram-wrapper {
+display: flex;
+justify-content: center;
+margin: 20px 0;
+}
+.instagram-media {
+max-width: 540px;
+min-width: 326px;
+}
+.twitter-wrapper {
+display: flex;
+justify-content: center;
+margin: 20px 0;
+}
+.video-placeholder,
+.tiktok-placeholder,
+.instagram-placeholder,
+.twitter-placeholder {
+background: var(--card-background);
+border: 2px dashed var(--card-separator-color);
+border-radius: 12px;
+padding: 30px;
+text-align: center;
+color: var(--card-text-color-main);
+}
+.video-placeholder p,
+.tiktok-placeholder p,
+.instagram-placeholder p,
+.twitter-placeholder p {
+margin-bottom: 15px;
+font-size: 1.1rem;
+font-weight: 500;
+}
+.video-placeholder a,
+.tiktok-placeholder a,
+.instagram-placeholder a,
+.twitter-placeholder a {
+display: inline-block;
+padding: 10px 20px;
+background: var(--accent-color);
+color: white;
+text-decoration: none;
+border-radius: 6px;
+font-weight: 500;
+transition: background 0.2s ease;
+}
+.video-placeholder a:hover,
+.tiktok-placeholder a:hover,
+.instagram-placeholder a:hover,
+.twitter-placeholder a:hover {
+background: var(--accent-color-darker);
+}
+@media (max-width: 768px) {
+.video-embed-container {
+margin: 15px -10px;
+border-radius: 8px;
+}
+.youtube-wrapper iframe {
+border-radius: 0;
+}
+.tiktok-embed,
+.instagram-media {
+min-width: 300px;
+max-width: 100%;
+}
+}
+.youtube-embed {
+border-left: 4px solid #FF0000;
+}
+.tiktok-embed {
+border-left: 4px solid #000000;
+}
+.instagram-embed {
+border-left: 4px solid #E4405F;
+}
+.twitter-embed {
+border-left: 4px solid #1DA1F2;
+}
+&lt;/style&gt;
+&lt;table&gt;
+&lt;thead&gt;
+&lt;tr&gt;
+&lt;th&gt;項目&lt;/th&gt;
+&lt;th&gt;データ&lt;/th&gt;
+&lt;/tr&gt;
+&lt;/thead&gt;
+&lt;tbody&gt;
+&lt;tr&gt;
+&lt;td&gt;チャンネル&lt;/td&gt;
+&lt;td&gt;Hitsujibungaku - Topic&lt;/td&gt;
+&lt;/tr&gt;
+&lt;tr&gt;
+&lt;td&gt;視聴数&lt;/td&gt;
+&lt;td&gt;40,227回&lt;/td&gt;
+&lt;/tr&gt;
+&lt;tr&gt;
+&lt;td&gt;いいね&lt;/td&gt;
+&lt;td&gt;910&lt;/td&gt;
+&lt;/tr&gt;
+&lt;tr&gt;
+&lt;td&gt;総合ランキング&lt;/td&gt;
+&lt;td&gt;43位&lt;/td&gt;
+&lt;/tr&gt;
+&lt;/tbody&gt;
+&lt;/table&gt;
+&lt;p&gt;&lt;a class="link" href="https://www.youtube.com/watch?v=DoC-Mpi7pLI" target="_blank" rel="noopener"
+&gt;📺 YouTubeで視聴&lt;/a&gt;&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;次回更新&lt;/strong&gt;: 明日 09:00予定&lt;/p&gt;</description></item><item><title>【Music】YouTube人気動画ランキング TOP18 - 2026-12-16</title><link>https://felice-vita-hub.github.io/post/youtube-music-2026-12-16/</link><pubDate>Wed, 16 Dec 2026 10:49:53 +0000</pubDate><guid>https://felice-vita-hub.github.io/post/youtube-music-2026-12-16/</guid><description>&lt;h2 id="-music-急上昇ランキング-top18"&gt;🎬 Music 急上昇ランキング TOP18
 &lt;/h2&gt;&lt;p&gt;&lt;strong&gt;更新&lt;/strong&gt;: 2026年12月16日 / &lt;strong&gt;対象動画&lt;/strong&gt;: 18本 / &lt;strong&gt;総視聴数&lt;/strong&gt;: 5,486,275回&lt;/p&gt;
 &lt;h3 id="1位-米津玄師---春が灯りkenshi-yonezu---harugatomori"&gt;1位: 米津玄師 - 春が灯り　Kenshi Yonezu - Harugatomori
 &lt;/h3&gt;
@@ -78903,2317 +81985,5 @@ border-left: 4px solid #1DA1F2;
 &lt;/tbody&gt;
 &lt;/table&gt;
 &lt;p&gt;&lt;a class="link" href="https://www.youtube.com/watch?v=FCC-lqiLTWI" target="_blank" rel="noopener"
-&gt;📺 YouTubeで視聴&lt;/a&gt;&lt;/p&gt;
-&lt;p&gt;&lt;strong&gt;次回更新&lt;/strong&gt;: 明日 09:00予定&lt;/p&gt;</description></item><item><title>【Music】YouTube人気動画ランキング TOP15 - 2026-11-17</title><link>https://felice-vita-hub.github.io/post/youtube-music-2026-11-17/</link><pubDate>Tue, 17 Nov 2026 06:05:00 +0000</pubDate><guid>https://felice-vita-hub.github.io/post/youtube-music-2026-11-17/</guid><description>&lt;h2 id="-music-急上昇ランキング-top15"&gt;🎬 Music 急上昇ランキング TOP15
-&lt;/h2&gt;&lt;p&gt;&lt;strong&gt;更新&lt;/strong&gt;: 2026年11月17日 / &lt;strong&gt;対象動画&lt;/strong&gt;: 15本 / &lt;strong&gt;総視聴数&lt;/strong&gt;: 6,833,348回&lt;/p&gt;
-&lt;h3 id="1位-txt-투모로우바이투게더-angel-bite-official-mv"&gt;1位: TXT (투모로우바이투게더) &amp;lsquo;Angel Bite&amp;rsquo; Official MV
-&lt;/h3&gt;
-&lt;div class="video-embed-container youtube-embed"&gt;
-&lt;div class="youtube-wrapper"&gt;
-&lt;iframe
-width="560"
-height="315"
-src="https://www.youtube-nocookie.com/embed/M9G4guYg-i8?rel=0&amp;modestbranding=1"
-title="動画"
-frameborder="0"
-allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture"
-allowfullscreen
-loading="lazy"&gt;
-&lt;/iframe&gt;
-&lt;/div&gt;
-&lt;/div&gt;
-&lt;style&gt;
-.video-embed-container {
-margin: 20px 0;
-border-radius: 12px;
-overflow: hidden;
-box-shadow: 0 4px 12px rgba(0,0,0,0.1);
-}
-.youtube-wrapper {
-position: relative;
-padding-bottom: 56.25%;
-height: 0;
-overflow: hidden;
-background: #000;
-}
-.youtube-wrapper iframe {
-position: absolute;
-top: 0;
-left: 0;
-width: 100%;
-height: 100%;
-border: 0;
-}
-.tiktok-wrapper {
-display: flex;
-justify-content: center;
-margin: 20px 0;
-}
-.tiktok-embed {
-max-width: 605px;
-min-width: 325px;
-}
-.instagram-wrapper {
-display: flex;
-justify-content: center;
-margin: 20px 0;
-}
-.instagram-media {
-max-width: 540px;
-min-width: 326px;
-}
-.twitter-wrapper {
-display: flex;
-justify-content: center;
-margin: 20px 0;
-}
-.video-placeholder,
-.tiktok-placeholder,
-.instagram-placeholder,
-.twitter-placeholder {
-background: var(--card-background);
-border: 2px dashed var(--card-separator-color);
-border-radius: 12px;
-padding: 30px;
-text-align: center;
-color: var(--card-text-color-main);
-}
-.video-placeholder p,
-.tiktok-placeholder p,
-.instagram-placeholder p,
-.twitter-placeholder p {
-margin-bottom: 15px;
-font-size: 1.1rem;
-font-weight: 500;
-}
-.video-placeholder a,
-.tiktok-placeholder a,
-.instagram-placeholder a,
-.twitter-placeholder a {
-display: inline-block;
-padding: 10px 20px;
-background: var(--accent-color);
-color: white;
-text-decoration: none;
-border-radius: 6px;
-font-weight: 500;
-transition: background 0.2s ease;
-}
-.video-placeholder a:hover,
-.tiktok-placeholder a:hover,
-.instagram-placeholder a:hover,
-.twitter-placeholder a:hover {
-background: var(--accent-color-darker);
-}
-@media (max-width: 768px) {
-.video-embed-container {
-margin: 15px -10px;
-border-radius: 8px;
-}
-.youtube-wrapper iframe {
-border-radius: 0;
-}
-.tiktok-embed,
-.instagram-media {
-min-width: 300px;
-max-width: 100%;
-}
-}
-.youtube-embed {
-border-left: 4px solid #FF0000;
-}
-.tiktok-embed {
-border-left: 4px solid #000000;
-}
-.instagram-embed {
-border-left: 4px solid #E4405F;
-}
-.twitter-embed {
-border-left: 4px solid #1DA1F2;
-}
-&lt;/style&gt;
-&lt;table&gt;
-&lt;thead&gt;
-&lt;tr&gt;
-&lt;th&gt;項目&lt;/th&gt;
-&lt;th&gt;データ&lt;/th&gt;
-&lt;/tr&gt;
-&lt;/thead&gt;
-&lt;tbody&gt;
-&lt;tr&gt;
-&lt;td&gt;チャンネル&lt;/td&gt;
-&lt;td&gt;HYBE LABELS&lt;/td&gt;
-&lt;/tr&gt;
-&lt;tr&gt;
-&lt;td&gt;視聴数&lt;/td&gt;
-&lt;td&gt;3,626,939回&lt;/td&gt;
-&lt;/tr&gt;
-&lt;tr&gt;
-&lt;td&gt;いいね&lt;/td&gt;
-&lt;td&gt;211,562&lt;/td&gt;
-&lt;/tr&gt;
-&lt;tr&gt;
-&lt;td&gt;総合ランキング&lt;/td&gt;
-&lt;td&gt;1位&lt;/td&gt;
-&lt;/tr&gt;
-&lt;/tbody&gt;
-&lt;/table&gt;
-&lt;p&gt;&lt;a class="link" href="https://www.youtube.com/watch?v=M9G4guYg-i8" target="_blank" rel="noopener"
-&gt;📺 YouTubeで視聴&lt;/a&gt;&lt;/p&gt;
-&lt;h3 id="2位-郷ひろみ新しい学校のリーダーズ-お嫁サンバthefirsttake"&gt;2位: 郷ひろみ×新しい学校のリーダーズ - お嫁サンバ / THE FIRST TAKE
-&lt;/h3&gt;
-&lt;div class="video-embed-container youtube-embed"&gt;
-&lt;div class="youtube-wrapper"&gt;
-&lt;iframe
-width="560"
-height="315"
-src="https://www.youtube-nocookie.com/embed/dGCQce7S7o8?rel=0&amp;modestbranding=1"
-title="動画"
-frameborder="0"
-allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture"
-allowfullscreen
-loading="lazy"&gt;
-&lt;/iframe&gt;
-&lt;/div&gt;
-&lt;/div&gt;
-&lt;style&gt;
-.video-embed-container {
-margin: 20px 0;
-border-radius: 12px;
-overflow: hidden;
-box-shadow: 0 4px 12px rgba(0,0,0,0.1);
-}
-.youtube-wrapper {
-position: relative;
-padding-bottom: 56.25%;
-height: 0;
-overflow: hidden;
-background: #000;
-}
-.youtube-wrapper iframe {
-position: absolute;
-top: 0;
-left: 0;
-width: 100%;
-height: 100%;
-border: 0;
-}
-.tiktok-wrapper {
-display: flex;
-justify-content: center;
-margin: 20px 0;
-}
-.tiktok-embed {
-max-width: 605px;
-min-width: 325px;
-}
-.instagram-wrapper {
-display: flex;
-justify-content: center;
-margin: 20px 0;
-}
-.instagram-media {
-max-width: 540px;
-min-width: 326px;
-}
-.twitter-wrapper {
-display: flex;
-justify-content: center;
-margin: 20px 0;
-}
-.video-placeholder,
-.tiktok-placeholder,
-.instagram-placeholder,
-.twitter-placeholder {
-background: var(--card-background);
-border: 2px dashed var(--card-separator-color);
-border-radius: 12px;
-padding: 30px;
-text-align: center;
-color: var(--card-text-color-main);
-}
-.video-placeholder p,
-.tiktok-placeholder p,
-.instagram-placeholder p,
-.twitter-placeholder p {
-margin-bottom: 15px;
-font-size: 1.1rem;
-font-weight: 500;
-}
-.video-placeholder a,
-.tiktok-placeholder a,
-.instagram-placeholder a,
-.twitter-placeholder a {
-display: inline-block;
-padding: 10px 20px;
-background: var(--accent-color);
-color: white;
-text-decoration: none;
-border-radius: 6px;
-font-weight: 500;
-transition: background 0.2s ease;
-}
-.video-placeholder a:hover,
-.tiktok-placeholder a:hover,
-.instagram-placeholder a:hover,
-.twitter-placeholder a:hover {
-background: var(--accent-color-darker);
-}
-@media (max-width: 768px) {
-.video-embed-container {
-margin: 15px -10px;
-border-radius: 8px;
-}
-.youtube-wrapper iframe {
-border-radius: 0;
-}
-.tiktok-embed,
-.instagram-media {
-min-width: 300px;
-max-width: 100%;
-}
-}
-.youtube-embed {
-border-left: 4px solid #FF0000;
-}
-.tiktok-embed {
-border-left: 4px solid #000000;
-}
-.instagram-embed {
-border-left: 4px solid #E4405F;
-}
-.twitter-embed {
-border-left: 4px solid #1DA1F2;
-}
-&lt;/style&gt;
-&lt;table&gt;
-&lt;thead&gt;
-&lt;tr&gt;
-&lt;th&gt;項目&lt;/th&gt;
-&lt;th&gt;データ&lt;/th&gt;
-&lt;/tr&gt;
-&lt;/thead&gt;
-&lt;tbody&gt;
-&lt;tr&gt;
-&lt;td&gt;チャンネル&lt;/td&gt;
-&lt;td&gt;THE FIRST TAKE&lt;/td&gt;
-&lt;/tr&gt;
-&lt;tr&gt;
-&lt;td&gt;視聴数&lt;/td&gt;
-&lt;td&gt;1,144,910回&lt;/td&gt;
-&lt;/tr&gt;
-&lt;tr&gt;
-&lt;td&gt;いいね&lt;/td&gt;
-&lt;td&gt;15,388&lt;/td&gt;
-&lt;/tr&gt;
-&lt;tr&gt;
-&lt;td&gt;総合ランキング&lt;/td&gt;
-&lt;td&gt;2位&lt;/td&gt;
-&lt;/tr&gt;
-&lt;/tbody&gt;
-&lt;/table&gt;
-&lt;p&gt;&lt;a class="link" href="https://www.youtube.com/watch?v=dGCQce7S7o8" target="_blank" rel="noopener"
-&gt;📺 YouTubeで視聴&lt;/a&gt;&lt;/p&gt;
-&lt;h3 id="3位-初星学園-メタモルフォーゼofficial-music-video-hatsuboshi-gakuen---metamorphose"&gt;3位: 初星学園 「メタモルフォーゼ」Official Music Video (HATSUBOSHI GAKUEN - Metamorphose)
-&lt;/h3&gt;
-&lt;div class="video-embed-container youtube-embed"&gt;
-&lt;div class="youtube-wrapper"&gt;
-&lt;iframe
-width="560"
-height="315"
-src="https://www.youtube-nocookie.com/embed/Y_I_NOHVwzI?rel=0&amp;modestbranding=1"
-title="動画"
-frameborder="0"
-allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture"
-allowfullscreen
-loading="lazy"&gt;
-&lt;/iframe&gt;
-&lt;/div&gt;
-&lt;/div&gt;
-&lt;style&gt;
-.video-embed-container {
-margin: 20px 0;
-border-radius: 12px;
-overflow: hidden;
-box-shadow: 0 4px 12px rgba(0,0,0,0.1);
-}
-.youtube-wrapper {
-position: relative;
-padding-bottom: 56.25%;
-height: 0;
-overflow: hidden;
-background: #000;
-}
-.youtube-wrapper iframe {
-position: absolute;
-top: 0;
-left: 0;
-width: 100%;
-height: 100%;
-border: 0;
-}
-.tiktok-wrapper {
-display: flex;
-justify-content: center;
-margin: 20px 0;
-}
-.tiktok-embed {
-max-width: 605px;
-min-width: 325px;
-}
-.instagram-wrapper {
-display: flex;
-justify-content: center;
-margin: 20px 0;
-}
-.instagram-media {
-max-width: 540px;
-min-width: 326px;
-}
-.twitter-wrapper {
-display: flex;
-justify-content: center;
-margin: 20px 0;
-}
-.video-placeholder,
-.tiktok-placeholder,
-.instagram-placeholder,
-.twitter-placeholder {
-background: var(--card-background);
-border: 2px dashed var(--card-separator-color);
-border-radius: 12px;
-padding: 30px;
-text-align: center;
-color: var(--card-text-color-main);
-}
-.video-placeholder p,
-.tiktok-placeholder p,
-.instagram-placeholder p,
-.twitter-placeholder p {
-margin-bottom: 15px;
-font-size: 1.1rem;
-font-weight: 500;
-}
-.video-placeholder a,
-.tiktok-placeholder a,
-.instagram-placeholder a,
-.twitter-placeholder a {
-display: inline-block;
-padding: 10px 20px;
-background: var(--accent-color);
-color: white;
-text-decoration: none;
-border-radius: 6px;
-font-weight: 500;
-transition: background 0.2s ease;
-}
-.video-placeholder a:hover,
-.tiktok-placeholder a:hover,
-.instagram-placeholder a:hover,
-.twitter-placeholder a:hover {
-background: var(--accent-color-darker);
-}
-@media (max-width: 768px) {
-.video-embed-container {
-margin: 15px -10px;
-border-radius: 8px;
-}
-.youtube-wrapper iframe {
-border-radius: 0;
-}
-.tiktok-embed,
-.instagram-media {
-min-width: 300px;
-max-width: 100%;
-}
-}
-.youtube-embed {
-border-left: 4px solid #FF0000;
-}
-.tiktok-embed {
-border-left: 4px solid #000000;
-}
-.instagram-embed {
-border-left: 4px solid #E4405F;
-}
-.twitter-embed {
-border-left: 4px solid #1DA1F2;
-}
-&lt;/style&gt;
-&lt;table&gt;
-&lt;thead&gt;
-&lt;tr&gt;
-&lt;th&gt;項目&lt;/th&gt;
-&lt;th&gt;データ&lt;/th&gt;
-&lt;/tr&gt;
-&lt;/thead&gt;
-&lt;tbody&gt;
-&lt;tr&gt;
-&lt;td&gt;チャンネル&lt;/td&gt;
-&lt;td&gt;初星学園&lt;/td&gt;
-&lt;/tr&gt;
-&lt;tr&gt;
-&lt;td&gt;視聴数&lt;/td&gt;
-&lt;td&gt;469,113回&lt;/td&gt;
-&lt;/tr&gt;
-&lt;tr&gt;
-&lt;td&gt;いいね&lt;/td&gt;
-&lt;td&gt;27,872&lt;/td&gt;
-&lt;/tr&gt;
-&lt;tr&gt;
-&lt;td&gt;総合ランキング&lt;/td&gt;
-&lt;td&gt;9位&lt;/td&gt;
-&lt;/tr&gt;
-&lt;/tbody&gt;
-&lt;/table&gt;
-&lt;p&gt;&lt;a class="link" href="https://www.youtube.com/watch?v=Y_I_NOHVwzI" target="_blank" rel="noopener"
-&gt;📺 YouTubeで視聴&lt;/a&gt;&lt;/p&gt;
-&lt;h3 id="4位-starglow--aurora--music-video-"&gt;4位: STARGLOW / Aurora -Music Video-
-&lt;/h3&gt;
-&lt;div class="video-embed-container youtube-embed"&gt;
-&lt;div class="youtube-wrapper"&gt;
-&lt;iframe
-width="560"
-height="315"
-src="https://www.youtube-nocookie.com/embed/pEn9DmzsQJw?rel=0&amp;modestbranding=1"
-title="動画"
-frameborder="0"
-allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture"
-allowfullscreen
-loading="lazy"&gt;
-&lt;/iframe&gt;
-&lt;/div&gt;
-&lt;/div&gt;
-&lt;style&gt;
-.video-embed-container {
-margin: 20px 0;
-border-radius: 12px;
-overflow: hidden;
-box-shadow: 0 4px 12px rgba(0,0,0,0.1);
-}
-.youtube-wrapper {
-position: relative;
-padding-bottom: 56.25%;
-height: 0;
-overflow: hidden;
-background: #000;
-}
-.youtube-wrapper iframe {
-position: absolute;
-top: 0;
-left: 0;
-width: 100%;
-height: 100%;
-border: 0;
-}
-.tiktok-wrapper {
-display: flex;
-justify-content: center;
-margin: 20px 0;
-}
-.tiktok-embed {
-max-width: 605px;
-min-width: 325px;
-}
-.instagram-wrapper {
-display: flex;
-justify-content: center;
-margin: 20px 0;
-}
-.instagram-media {
-max-width: 540px;
-min-width: 326px;
-}
-.twitter-wrapper {
-display: flex;
-justify-content: center;
-margin: 20px 0;
-}
-.video-placeholder,
-.tiktok-placeholder,
-.instagram-placeholder,
-.twitter-placeholder {
-background: var(--card-background);
-border: 2px dashed var(--card-separator-color);
-border-radius: 12px;
-padding: 30px;
-text-align: center;
-color: var(--card-text-color-main);
-}
-.video-placeholder p,
-.tiktok-placeholder p,
-.instagram-placeholder p,
-.twitter-placeholder p {
-margin-bottom: 15px;
-font-size: 1.1rem;
-font-weight: 500;
-}
-.video-placeholder a,
-.tiktok-placeholder a,
-.instagram-placeholder a,
-.twitter-placeholder a {
-display: inline-block;
-padding: 10px 20px;
-background: var(--accent-color);
-color: white;
-text-decoration: none;
-border-radius: 6px;
-font-weight: 500;
-transition: background 0.2s ease;
-}
-.video-placeholder a:hover,
-.tiktok-placeholder a:hover,
-.instagram-placeholder a:hover,
-.twitter-placeholder a:hover {
-background: var(--accent-color-darker);
-}
-@media (max-width: 768px) {
-.video-embed-container {
-margin: 15px -10px;
-border-radius: 8px;
-}
-.youtube-wrapper iframe {
-border-radius: 0;
-}
-.tiktok-embed,
-.instagram-media {
-min-width: 300px;
-max-width: 100%;
-}
-}
-.youtube-embed {
-border-left: 4px solid #FF0000;
-}
-.tiktok-embed {
-border-left: 4px solid #000000;
-}
-.instagram-embed {
-border-left: 4px solid #E4405F;
-}
-.twitter-embed {
-border-left: 4px solid #1DA1F2;
-}
-&lt;/style&gt;
-&lt;table&gt;
-&lt;thead&gt;
-&lt;tr&gt;
-&lt;th&gt;項目&lt;/th&gt;
-&lt;th&gt;データ&lt;/th&gt;
-&lt;/tr&gt;
-&lt;/thead&gt;
-&lt;tbody&gt;
-&lt;tr&gt;
-&lt;td&gt;チャンネル&lt;/td&gt;
-&lt;td&gt;STARGLOW Official&lt;/td&gt;
-&lt;/tr&gt;
-&lt;tr&gt;
-&lt;td&gt;視聴数&lt;/td&gt;
-&lt;td&gt;277,517回&lt;/td&gt;
-&lt;/tr&gt;
-&lt;tr&gt;
-&lt;td&gt;いいね&lt;/td&gt;
-&lt;td&gt;19,245&lt;/td&gt;
-&lt;/tr&gt;
-&lt;tr&gt;
-&lt;td&gt;総合ランキング&lt;/td&gt;
-&lt;td&gt;14位&lt;/td&gt;
-&lt;/tr&gt;
-&lt;/tbody&gt;
-&lt;/table&gt;
-&lt;p&gt;&lt;a class="link" href="https://www.youtube.com/watch?v=pEn9DmzsQJw" target="_blank" rel="noopener"
-&gt;📺 YouTubeで視聴&lt;/a&gt;&lt;/p&gt;
-&lt;h3 id="5位-angel-bite"&gt;5位: Angel Bite
-&lt;/h3&gt;
-&lt;div class="video-embed-container youtube-embed"&gt;
-&lt;div class="youtube-wrapper"&gt;
-&lt;iframe
-width="560"
-height="315"
-src="https://www.youtube-nocookie.com/embed/5JkTq9rOYI8?rel=0&amp;modestbranding=1"
-title="動画"
-frameborder="0"
-allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture"
-allowfullscreen
-loading="lazy"&gt;
-&lt;/iframe&gt;
-&lt;/div&gt;
-&lt;/div&gt;
-&lt;style&gt;
-.video-embed-container {
-margin: 20px 0;
-border-radius: 12px;
-overflow: hidden;
-box-shadow: 0 4px 12px rgba(0,0,0,0.1);
-}
-.youtube-wrapper {
-position: relative;
-padding-bottom: 56.25%;
-height: 0;
-overflow: hidden;
-background: #000;
-}
-.youtube-wrapper iframe {
-position: absolute;
-top: 0;
-left: 0;
-width: 100%;
-height: 100%;
-border: 0;
-}
-.tiktok-wrapper {
-display: flex;
-justify-content: center;
-margin: 20px 0;
-}
-.tiktok-embed {
-max-width: 605px;
-min-width: 325px;
-}
-.instagram-wrapper {
-display: flex;
-justify-content: center;
-margin: 20px 0;
-}
-.instagram-media {
-max-width: 540px;
-min-width: 326px;
-}
-.twitter-wrapper {
-display: flex;
-justify-content: center;
-margin: 20px 0;
-}
-.video-placeholder,
-.tiktok-placeholder,
-.instagram-placeholder,
-.twitter-placeholder {
-background: var(--card-background);
-border: 2px dashed var(--card-separator-color);
-border-radius: 12px;
-padding: 30px;
-text-align: center;
-color: var(--card-text-color-main);
-}
-.video-placeholder p,
-.tiktok-placeholder p,
-.instagram-placeholder p,
-.twitter-placeholder p {
-margin-bottom: 15px;
-font-size: 1.1rem;
-font-weight: 500;
-}
-.video-placeholder a,
-.tiktok-placeholder a,
-.instagram-placeholder a,
-.twitter-placeholder a {
-display: inline-block;
-padding: 10px 20px;
-background: var(--accent-color);
-color: white;
-text-decoration: none;
-border-radius: 6px;
-font-weight: 500;
-transition: background 0.2s ease;
-}
-.video-placeholder a:hover,
-.tiktok-placeholder a:hover,
-.instagram-placeholder a:hover,
-.twitter-placeholder a:hover {
-background: var(--accent-color-darker);
-}
-@media (max-width: 768px) {
-.video-embed-container {
-margin: 15px -10px;
-border-radius: 8px;
-}
-.youtube-wrapper iframe {
-border-radius: 0;
-}
-.tiktok-embed,
-.instagram-media {
-min-width: 300px;
-max-width: 100%;
-}
-}
-.youtube-embed {
-border-left: 4px solid #FF0000;
-}
-.tiktok-embed {
-border-left: 4px solid #000000;
-}
-.instagram-embed {
-border-left: 4px solid #E4405F;
-}
-.twitter-embed {
-border-left: 4px solid #1DA1F2;
-}
-&lt;/style&gt;
-&lt;table&gt;
-&lt;thead&gt;
-&lt;tr&gt;
-&lt;th&gt;項目&lt;/th&gt;
-&lt;th&gt;データ&lt;/th&gt;
-&lt;/tr&gt;
-&lt;/thead&gt;
-&lt;tbody&gt;
-&lt;tr&gt;
-&lt;td&gt;チャンネル&lt;/td&gt;
-&lt;td&gt;TOMORROW BY TOGETHER - Topic&lt;/td&gt;
-&lt;/tr&gt;
-&lt;tr&gt;
-&lt;td&gt;視聴数&lt;/td&gt;
-&lt;td&gt;248,824回&lt;/td&gt;
-&lt;/tr&gt;
-&lt;tr&gt;
-&lt;td&gt;いいね&lt;/td&gt;
-&lt;td&gt;17,368&lt;/td&gt;
-&lt;/tr&gt;
-&lt;tr&gt;
-&lt;td&gt;総合ランキング&lt;/td&gt;
-&lt;td&gt;17位&lt;/td&gt;
-&lt;/tr&gt;
-&lt;/tbody&gt;
-&lt;/table&gt;
-&lt;p&gt;&lt;a class="link" href="https://www.youtube.com/watch?v=5JkTq9rOYI8" target="_blank" rel="noopener"
-&gt;📺 YouTubeで視聴&lt;/a&gt;&lt;/p&gt;
-&lt;h3 id="6位-xg---depends-performance-video"&gt;6位: XG - DEPENDS (Performance Video)
-&lt;/h3&gt;
-&lt;div class="video-embed-container youtube-embed"&gt;
-&lt;div class="youtube-wrapper"&gt;
-&lt;iframe
-width="560"
-height="315"
-src="https://www.youtube-nocookie.com/embed/_B0QvdeXjdE?rel=0&amp;modestbranding=1"
-title="動画"
-frameborder="0"
-allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture"
-allowfullscreen
-loading="lazy"&gt;
-&lt;/iframe&gt;
-&lt;/div&gt;
-&lt;/div&gt;
-&lt;style&gt;
-.video-embed-container {
-margin: 20px 0;
-border-radius: 12px;
-overflow: hidden;
-box-shadow: 0 4px 12px rgba(0,0,0,0.1);
-}
-.youtube-wrapper {
-position: relative;
-padding-bottom: 56.25%;
-height: 0;
-overflow: hidden;
-background: #000;
-}
-.youtube-wrapper iframe {
-position: absolute;
-top: 0;
-left: 0;
-width: 100%;
-height: 100%;
-border: 0;
-}
-.tiktok-wrapper {
-display: flex;
-justify-content: center;
-margin: 20px 0;
-}
-.tiktok-embed {
-max-width: 605px;
-min-width: 325px;
-}
-.instagram-wrapper {
-display: flex;
-justify-content: center;
-margin: 20px 0;
-}
-.instagram-media {
-max-width: 540px;
-min-width: 326px;
-}
-.twitter-wrapper {
-display: flex;
-justify-content: center;
-margin: 20px 0;
-}
-.video-placeholder,
-.tiktok-placeholder,
-.instagram-placeholder,
-.twitter-placeholder {
-background: var(--card-background);
-border: 2px dashed var(--card-separator-color);
-border-radius: 12px;
-padding: 30px;
-text-align: center;
-color: var(--card-text-color-main);
-}
-.video-placeholder p,
-.tiktok-placeholder p,
-.instagram-placeholder p,
-.twitter-placeholder p {
-margin-bottom: 15px;
-font-size: 1.1rem;
-font-weight: 500;
-}
-.video-placeholder a,
-.tiktok-placeholder a,
-.instagram-placeholder a,
-.twitter-placeholder a {
-display: inline-block;
-padding: 10px 20px;
-background: var(--accent-color);
-color: white;
-text-decoration: none;
-border-radius: 6px;
-font-weight: 500;
-transition: background 0.2s ease;
-}
-.video-placeholder a:hover,
-.tiktok-placeholder a:hover,
-.instagram-placeholder a:hover,
-.twitter-placeholder a:hover {
-background: var(--accent-color-darker);
-}
-@media (max-width: 768px) {
-.video-embed-container {
-margin: 15px -10px;
-border-radius: 8px;
-}
-.youtube-wrapper iframe {
-border-radius: 0;
-}
-.tiktok-embed,
-.instagram-media {
-min-width: 300px;
-max-width: 100%;
-}
-}
-.youtube-embed {
-border-left: 4px solid #FF0000;
-}
-.tiktok-embed {
-border-left: 4px solid #000000;
-}
-.instagram-embed {
-border-left: 4px solid #E4405F;
-}
-.twitter-embed {
-border-left: 4px solid #1DA1F2;
-}
-&lt;/style&gt;
-&lt;table&gt;
-&lt;thead&gt;
-&lt;tr&gt;
-&lt;th&gt;項目&lt;/th&gt;
-&lt;th&gt;データ&lt;/th&gt;
-&lt;/tr&gt;
-&lt;/thead&gt;
-&lt;tbody&gt;
-&lt;tr&gt;
-&lt;td&gt;チャンネル&lt;/td&gt;
-&lt;td&gt;XG&lt;/td&gt;
-&lt;/tr&gt;
-&lt;tr&gt;
-&lt;td&gt;視聴数&lt;/td&gt;
-&lt;td&gt;183,784回&lt;/td&gt;
-&lt;/tr&gt;
-&lt;tr&gt;
-&lt;td&gt;いいね&lt;/td&gt;
-&lt;td&gt;26,756&lt;/td&gt;
-&lt;/tr&gt;
-&lt;tr&gt;
-&lt;td&gt;総合ランキング&lt;/td&gt;
-&lt;td&gt;18位&lt;/td&gt;
-&lt;/tr&gt;
-&lt;/tbody&gt;
-&lt;/table&gt;
-&lt;p&gt;&lt;a class="link" href="https://www.youtube.com/watch?v=_B0QvdeXjdE" target="_blank" rel="noopener"
-&gt;📺 YouTubeで視聴&lt;/a&gt;&lt;/p&gt;
-&lt;h3 id="7位-lightsum-ライトサム---夜を歩く君へofficial-music-video"&gt;7位: LIGHTSUM (ライトサム) - 「夜を歩く君へ」Official Music Video
-&lt;/h3&gt;
-&lt;div class="video-embed-container youtube-embed"&gt;
-&lt;div class="youtube-wrapper"&gt;
-&lt;iframe
-width="560"
-height="315"
-src="https://www.youtube-nocookie.com/embed/bbnBqGCQ1EE?rel=0&amp;modestbranding=1"
-title="動画"
-frameborder="0"
-allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture"
-allowfullscreen
-loading="lazy"&gt;
-&lt;/iframe&gt;
-&lt;/div&gt;
-&lt;/div&gt;
-&lt;style&gt;
-.video-embed-container {
-margin: 20px 0;
-border-radius: 12px;
-overflow: hidden;
-box-shadow: 0 4px 12px rgba(0,0,0,0.1);
-}
-.youtube-wrapper {
-position: relative;
-padding-bottom: 56.25%;
-height: 0;
-overflow: hidden;
-background: #000;
-}
-.youtube-wrapper iframe {
-position: absolute;
-top: 0;
-left: 0;
-width: 100%;
-height: 100%;
-border: 0;
-}
-.tiktok-wrapper {
-display: flex;
-justify-content: center;
-margin: 20px 0;
-}
-.tiktok-embed {
-max-width: 605px;
-min-width: 325px;
-}
-.instagram-wrapper {
-display: flex;
-justify-content: center;
-margin: 20px 0;
-}
-.instagram-media {
-max-width: 540px;
-min-width: 326px;
-}
-.twitter-wrapper {
-display: flex;
-justify-content: center;
-margin: 20px 0;
-}
-.video-placeholder,
-.tiktok-placeholder,
-.instagram-placeholder,
-.twitter-placeholder {
-background: var(--card-background);
-border: 2px dashed var(--card-separator-color);
-border-radius: 12px;
-padding: 30px;
-text-align: center;
-color: var(--card-text-color-main);
-}
-.video-placeholder p,
-.tiktok-placeholder p,
-.instagram-placeholder p,
-.twitter-placeholder p {
-margin-bottom: 15px;
-font-size: 1.1rem;
-font-weight: 500;
-}
-.video-placeholder a,
-.tiktok-placeholder a,
-.instagram-placeholder a,
-.twitter-placeholder a {
-display: inline-block;
-padding: 10px 20px;
-background: var(--accent-color);
-color: white;
-text-decoration: none;
-border-radius: 6px;
-font-weight: 500;
-transition: background 0.2s ease;
-}
-.video-placeholder a:hover,
-.tiktok-placeholder a:hover,
-.instagram-placeholder a:hover,
-.twitter-placeholder a:hover {
-background: var(--accent-color-darker);
-}
-@media (max-width: 768px) {
-.video-embed-container {
-margin: 15px -10px;
-border-radius: 8px;
-}
-.youtube-wrapper iframe {
-border-radius: 0;
-}
-.tiktok-embed,
-.instagram-media {
-min-width: 300px;
-max-width: 100%;
-}
-}
-.youtube-embed {
-border-left: 4px solid #FF0000;
-}
-.tiktok-embed {
-border-left: 4px solid #000000;
-}
-.instagram-embed {
-border-left: 4px solid #E4405F;
-}
-.twitter-embed {
-border-left: 4px solid #1DA1F2;
-}
-&lt;/style&gt;
-&lt;table&gt;
-&lt;thead&gt;
-&lt;tr&gt;
-&lt;th&gt;項目&lt;/th&gt;
-&lt;th&gt;データ&lt;/th&gt;
-&lt;/tr&gt;
-&lt;/thead&gt;
-&lt;tbody&gt;
-&lt;tr&gt;
-&lt;td&gt;チャンネル&lt;/td&gt;
-&lt;td&gt;LIGHTSUM&lt;/td&gt;
-&lt;/tr&gt;
-&lt;tr&gt;
-&lt;td&gt;視聴数&lt;/td&gt;
-&lt;td&gt;209,256回&lt;/td&gt;
-&lt;/tr&gt;
-&lt;tr&gt;
-&lt;td&gt;いいね&lt;/td&gt;
-&lt;td&gt;3,609&lt;/td&gt;
-&lt;/tr&gt;
-&lt;tr&gt;
-&lt;td&gt;総合ランキング&lt;/td&gt;
-&lt;td&gt;19位&lt;/td&gt;
-&lt;/tr&gt;
-&lt;/tbody&gt;
-&lt;/table&gt;
-&lt;p&gt;&lt;a class="link" href="https://www.youtube.com/watch?v=bbnBqGCQ1EE" target="_blank" rel="noopener"
-&gt;📺 YouTubeで視聴&lt;/a&gt;&lt;/p&gt;
-&lt;h3 id="8位-slash"&gt;8位: /SLASH
-&lt;/h3&gt;
-&lt;div class="video-embed-container youtube-embed"&gt;
-&lt;div class="youtube-wrapper"&gt;
-&lt;iframe
-width="560"
-height="315"
-src="https://www.youtube-nocookie.com/embed/rcdHVdOGhNs?rel=0&amp;modestbranding=1"
-title="動画"
-frameborder="0"
-allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture"
-allowfullscreen
-loading="lazy"&gt;
-&lt;/iframe&gt;
-&lt;/div&gt;
-&lt;/div&gt;
-&lt;style&gt;
-.video-embed-container {
-margin: 20px 0;
-border-radius: 12px;
-overflow: hidden;
-box-shadow: 0 4px 12px rgba(0,0,0,0.1);
-}
-.youtube-wrapper {
-position: relative;
-padding-bottom: 56.25%;
-height: 0;
-overflow: hidden;
-background: #000;
-}
-.youtube-wrapper iframe {
-position: absolute;
-top: 0;
-left: 0;
-width: 100%;
-height: 100%;
-border: 0;
-}
-.tiktok-wrapper {
-display: flex;
-justify-content: center;
-margin: 20px 0;
-}
-.tiktok-embed {
-max-width: 605px;
-min-width: 325px;
-}
-.instagram-wrapper {
-display: flex;
-justify-content: center;
-margin: 20px 0;
-}
-.instagram-media {
-max-width: 540px;
-min-width: 326px;
-}
-.twitter-wrapper {
-display: flex;
-justify-content: center;
-margin: 20px 0;
-}
-.video-placeholder,
-.tiktok-placeholder,
-.instagram-placeholder,
-.twitter-placeholder {
-background: var(--card-background);
-border: 2px dashed var(--card-separator-color);
-border-radius: 12px;
-padding: 30px;
-text-align: center;
-color: var(--card-text-color-main);
-}
-.video-placeholder p,
-.tiktok-placeholder p,
-.instagram-placeholder p,
-.twitter-placeholder p {
-margin-bottom: 15px;
-font-size: 1.1rem;
-font-weight: 500;
-}
-.video-placeholder a,
-.tiktok-placeholder a,
-.instagram-placeholder a,
-.twitter-placeholder a {
-display: inline-block;
-padding: 10px 20px;
-background: var(--accent-color);
-color: white;
-text-decoration: none;
-border-radius: 6px;
-font-weight: 500;
-transition: background 0.2s ease;
-}
-.video-placeholder a:hover,
-.tiktok-placeholder a:hover,
-.instagram-placeholder a:hover,
-.twitter-placeholder a:hover {
-background: var(--accent-color-darker);
-}
-@media (max-width: 768px) {
-.video-embed-container {
-margin: 15px -10px;
-border-radius: 8px;
-}
-.youtube-wrapper iframe {
-border-radius: 0;
-}
-.tiktok-embed,
-.instagram-media {
-min-width: 300px;
-max-width: 100%;
-}
-}
-.youtube-embed {
-border-left: 4px solid #FF0000;
-}
-.tiktok-embed {
-border-left: 4px solid #000000;
-}
-.instagram-embed {
-border-left: 4px solid #E4405F;
-}
-.twitter-embed {
-border-left: 4px solid #1DA1F2;
-}
-&lt;/style&gt;
-&lt;table&gt;
-&lt;thead&gt;
-&lt;tr&gt;
-&lt;th&gt;項目&lt;/th&gt;
-&lt;th&gt;データ&lt;/th&gt;
-&lt;/tr&gt;
-&lt;/thead&gt;
-&lt;tbody&gt;
-&lt;tr&gt;
-&lt;td&gt;チャンネル&lt;/td&gt;
-&lt;td&gt;ROF-MAO - Topic&lt;/td&gt;
-&lt;/tr&gt;
-&lt;tr&gt;
-&lt;td&gt;視聴数&lt;/td&gt;
-&lt;td&gt;235,425回&lt;/td&gt;
-&lt;/tr&gt;
-&lt;tr&gt;
-&lt;td&gt;いいね&lt;/td&gt;
-&lt;td&gt;16,219&lt;/td&gt;
-&lt;/tr&gt;
-&lt;tr&gt;
-&lt;td&gt;総合ランキング&lt;/td&gt;
-&lt;td&gt;21位&lt;/td&gt;
-&lt;/tr&gt;
-&lt;/tbody&gt;
-&lt;/table&gt;
-&lt;p&gt;&lt;a class="link" href="https://www.youtube.com/watch?v=rcdHVdOGhNs" target="_blank" rel="noopener"
-&gt;📺 YouTubeで視聴&lt;/a&gt;&lt;/p&gt;
-&lt;h3 id="9位-ateez에이티즈---친구-thank-u-mv"&gt;9位: ATEEZ(에이티즈) - &amp;lsquo;친구 (THANK U)&amp;rsquo; MV
-&lt;/h3&gt;
-&lt;div class="video-embed-container youtube-embed"&gt;
-&lt;div class="youtube-wrapper"&gt;
-&lt;iframe
-width="560"
-height="315"
-src="https://www.youtube-nocookie.com/embed/4BSexJbNNLY?rel=0&amp;modestbranding=1"
-title="動画"
-frameborder="0"
-allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture"
-allowfullscreen
-loading="lazy"&gt;
-&lt;/iframe&gt;
-&lt;/div&gt;
-&lt;/div&gt;
-&lt;style&gt;
-.video-embed-container {
-margin: 20px 0;
-border-radius: 12px;
-overflow: hidden;
-box-shadow: 0 4px 12px rgba(0,0,0,0.1);
-}
-.youtube-wrapper {
-position: relative;
-padding-bottom: 56.25%;
-height: 0;
-overflow: hidden;
-background: #000;
-}
-.youtube-wrapper iframe {
-position: absolute;
-top: 0;
-left: 0;
-width: 100%;
-height: 100%;
-border: 0;
-}
-.tiktok-wrapper {
-display: flex;
-justify-content: center;
-margin: 20px 0;
-}
-.tiktok-embed {
-max-width: 605px;
-min-width: 325px;
-}
-.instagram-wrapper {
-display: flex;
-justify-content: center;
-margin: 20px 0;
-}
-.instagram-media {
-max-width: 540px;
-min-width: 326px;
-}
-.twitter-wrapper {
-display: flex;
-justify-content: center;
-margin: 20px 0;
-}
-.video-placeholder,
-.tiktok-placeholder,
-.instagram-placeholder,
-.twitter-placeholder {
-background: var(--card-background);
-border: 2px dashed var(--card-separator-color);
-border-radius: 12px;
-padding: 30px;
-text-align: center;
-color: var(--card-text-color-main);
-}
-.video-placeholder p,
-.tiktok-placeholder p,
-.instagram-placeholder p,
-.twitter-placeholder p {
-margin-bottom: 15px;
-font-size: 1.1rem;
-font-weight: 500;
-}
-.video-placeholder a,
-.tiktok-placeholder a,
-.instagram-placeholder a,
-.twitter-placeholder a {
-display: inline-block;
-padding: 10px 20px;
-background: var(--accent-color);
-color: white;
-text-decoration: none;
-border-radius: 6px;
-font-weight: 500;
-transition: background 0.2s ease;
-}
-.video-placeholder a:hover,
-.tiktok-placeholder a:hover,
-.instagram-placeholder a:hover,
-.twitter-placeholder a:hover {
-background: var(--accent-color-darker);
-}
-@media (max-width: 768px) {
-.video-embed-container {
-margin: 15px -10px;
-border-radius: 8px;
-}
-.youtube-wrapper iframe {
-border-radius: 0;
-}
-.tiktok-embed,
-.instagram-media {
-min-width: 300px;
-max-width: 100%;
-}
-}
-.youtube-embed {
-border-left: 4px solid #FF0000;
-}
-.tiktok-embed {
-border-left: 4px solid #000000;
-}
-.instagram-embed {
-border-left: 4px solid #E4405F;
-}
-.twitter-embed {
-border-left: 4px solid #1DA1F2;
-}
-&lt;/style&gt;
-&lt;table&gt;
-&lt;thead&gt;
-&lt;tr&gt;
-&lt;th&gt;項目&lt;/th&gt;
-&lt;th&gt;データ&lt;/th&gt;
-&lt;/tr&gt;
-&lt;/thead&gt;
-&lt;tbody&gt;
-&lt;tr&gt;
-&lt;td&gt;チャンネル&lt;/td&gt;
-&lt;td&gt;ATEEZ&lt;/td&gt;
-&lt;/tr&gt;
-&lt;tr&gt;
-&lt;td&gt;視聴数&lt;/td&gt;
-&lt;td&gt;76,289回&lt;/td&gt;
-&lt;/tr&gt;
-&lt;tr&gt;
-&lt;td&gt;いいね&lt;/td&gt;
-&lt;td&gt;21,985&lt;/td&gt;
-&lt;/tr&gt;
-&lt;tr&gt;
-&lt;td&gt;総合ランキング&lt;/td&gt;
-&lt;td&gt;30位&lt;/td&gt;
-&lt;/tr&gt;
-&lt;/tbody&gt;
-&lt;/table&gt;
-&lt;p&gt;&lt;a class="link" href="https://www.youtube.com/watch?v=4BSexJbNNLY" target="_blank" rel="noopener"
-&gt;📺 YouTubeで視聴&lt;/a&gt;&lt;/p&gt;
-&lt;h3 id="10位-hagane-crystal-of-tears"&gt;10位: HAGANE-Crystal of Tears
-&lt;/h3&gt;
-&lt;div class="video-embed-container youtube-embed"&gt;
-&lt;div class="youtube-wrapper"&gt;
-&lt;iframe
-width="560"
-height="315"
-src="https://www.youtube-nocookie.com/embed/sM6rpgwrano?rel=0&amp;modestbranding=1"
-title="動画"
-frameborder="0"
-allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture"
-allowfullscreen
-loading="lazy"&gt;
-&lt;/iframe&gt;
-&lt;/div&gt;
-&lt;/div&gt;
-&lt;style&gt;
-.video-embed-container {
-margin: 20px 0;
-border-radius: 12px;
-overflow: hidden;
-box-shadow: 0 4px 12px rgba(0,0,0,0.1);
-}
-.youtube-wrapper {
-position: relative;
-padding-bottom: 56.25%;
-height: 0;
-overflow: hidden;
-background: #000;
-}
-.youtube-wrapper iframe {
-position: absolute;
-top: 0;
-left: 0;
-width: 100%;
-height: 100%;
-border: 0;
-}
-.tiktok-wrapper {
-display: flex;
-justify-content: center;
-margin: 20px 0;
-}
-.tiktok-embed {
-max-width: 605px;
-min-width: 325px;
-}
-.instagram-wrapper {
-display: flex;
-justify-content: center;
-margin: 20px 0;
-}
-.instagram-media {
-max-width: 540px;
-min-width: 326px;
-}
-.twitter-wrapper {
-display: flex;
-justify-content: center;
-margin: 20px 0;
-}
-.video-placeholder,
-.tiktok-placeholder,
-.instagram-placeholder,
-.twitter-placeholder {
-background: var(--card-background);
-border: 2px dashed var(--card-separator-color);
-border-radius: 12px;
-padding: 30px;
-text-align: center;
-color: var(--card-text-color-main);
-}
-.video-placeholder p,
-.tiktok-placeholder p,
-.instagram-placeholder p,
-.twitter-placeholder p {
-margin-bottom: 15px;
-font-size: 1.1rem;
-font-weight: 500;
-}
-.video-placeholder a,
-.tiktok-placeholder a,
-.instagram-placeholder a,
-.twitter-placeholder a {
-display: inline-block;
-padding: 10px 20px;
-background: var(--accent-color);
-color: white;
-text-decoration: none;
-border-radius: 6px;
-font-weight: 500;
-transition: background 0.2s ease;
-}
-.video-placeholder a:hover,
-.tiktok-placeholder a:hover,
-.instagram-placeholder a:hover,
-.twitter-placeholder a:hover {
-background: var(--accent-color-darker);
-}
-@media (max-width: 768px) {
-.video-embed-container {
-margin: 15px -10px;
-border-radius: 8px;
-}
-.youtube-wrapper iframe {
-border-radius: 0;
-}
-.tiktok-embed,
-.instagram-media {
-min-width: 300px;
-max-width: 100%;
-}
-}
-.youtube-embed {
-border-left: 4px solid #FF0000;
-}
-.tiktok-embed {
-border-left: 4px solid #000000;
-}
-.instagram-embed {
-border-left: 4px solid #E4405F;
-}
-.twitter-embed {
-border-left: 4px solid #1DA1F2;
-}
-&lt;/style&gt;
-&lt;table&gt;
-&lt;thead&gt;
-&lt;tr&gt;
-&lt;th&gt;項目&lt;/th&gt;
-&lt;th&gt;データ&lt;/th&gt;
-&lt;/tr&gt;
-&lt;/thead&gt;
-&lt;tbody&gt;
-&lt;tr&gt;
-&lt;td&gt;チャンネル&lt;/td&gt;
-&lt;td&gt;HAGANE&lt;/td&gt;
-&lt;/tr&gt;
-&lt;tr&gt;
-&lt;td&gt;視聴数&lt;/td&gt;
-&lt;td&gt;78,473回&lt;/td&gt;
-&lt;/tr&gt;
-&lt;tr&gt;
-&lt;td&gt;いいね&lt;/td&gt;
-&lt;td&gt;4,830&lt;/td&gt;
-&lt;/tr&gt;
-&lt;tr&gt;
-&lt;td&gt;総合ランキング&lt;/td&gt;
-&lt;td&gt;33位&lt;/td&gt;
-&lt;/tr&gt;
-&lt;/tbody&gt;
-&lt;/table&gt;
-&lt;p&gt;&lt;a class="link" href="https://www.youtube.com/watch?v=sM6rpgwrano" target="_blank" rel="noopener"
-&gt;📺 YouTubeで視聴&lt;/a&gt;&lt;/p&gt;
-&lt;h3 id="11位-kamui--ピーナッツくん---visa-prodlion-melo-official-music-video"&gt;11位: Kamui &amp;amp; ピーナッツくん - VISA prod.Lion melo (official music video)
-&lt;/h3&gt;
-&lt;div class="video-embed-container youtube-embed"&gt;
-&lt;div class="youtube-wrapper"&gt;
-&lt;iframe
-width="560"
-height="315"
-src="https://www.youtube-nocookie.com/embed/JNaCIli4NN8?rel=0&amp;modestbranding=1"
-title="動画"
-frameborder="0"
-allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture"
-allowfullscreen
-loading="lazy"&gt;
-&lt;/iframe&gt;
-&lt;/div&gt;
-&lt;/div&gt;
-&lt;style&gt;
-.video-embed-container {
-margin: 20px 0;
-border-radius: 12px;
-overflow: hidden;
-box-shadow: 0 4px 12px rgba(0,0,0,0.1);
-}
-.youtube-wrapper {
-position: relative;
-padding-bottom: 56.25%;
-height: 0;
-overflow: hidden;
-background: #000;
-}
-.youtube-wrapper iframe {
-position: absolute;
-top: 0;
-left: 0;
-width: 100%;
-height: 100%;
-border: 0;
-}
-.tiktok-wrapper {
-display: flex;
-justify-content: center;
-margin: 20px 0;
-}
-.tiktok-embed {
-max-width: 605px;
-min-width: 325px;
-}
-.instagram-wrapper {
-display: flex;
-justify-content: center;
-margin: 20px 0;
-}
-.instagram-media {
-max-width: 540px;
-min-width: 326px;
-}
-.twitter-wrapper {
-display: flex;
-justify-content: center;
-margin: 20px 0;
-}
-.video-placeholder,
-.tiktok-placeholder,
-.instagram-placeholder,
-.twitter-placeholder {
-background: var(--card-background);
-border: 2px dashed var(--card-separator-color);
-border-radius: 12px;
-padding: 30px;
-text-align: center;
-color: var(--card-text-color-main);
-}
-.video-placeholder p,
-.tiktok-placeholder p,
-.instagram-placeholder p,
-.twitter-placeholder p {
-margin-bottom: 15px;
-font-size: 1.1rem;
-font-weight: 500;
-}
-.video-placeholder a,
-.tiktok-placeholder a,
-.instagram-placeholder a,
-.twitter-placeholder a {
-display: inline-block;
-padding: 10px 20px;
-background: var(--accent-color);
-color: white;
-text-decoration: none;
-border-radius: 6px;
-font-weight: 500;
-transition: background 0.2s ease;
-}
-.video-placeholder a:hover,
-.tiktok-placeholder a:hover,
-.instagram-placeholder a:hover,
-.twitter-placeholder a:hover {
-background: var(--accent-color-darker);
-}
-@media (max-width: 768px) {
-.video-embed-container {
-margin: 15px -10px;
-border-radius: 8px;
-}
-.youtube-wrapper iframe {
-border-radius: 0;
-}
-.tiktok-embed,
-.instagram-media {
-min-width: 300px;
-max-width: 100%;
-}
-}
-.youtube-embed {
-border-left: 4px solid #FF0000;
-}
-.tiktok-embed {
-border-left: 4px solid #000000;
-}
-.instagram-embed {
-border-left: 4px solid #E4405F;
-}
-.twitter-embed {
-border-left: 4px solid #1DA1F2;
-}
-&lt;/style&gt;
-&lt;table&gt;
-&lt;thead&gt;
-&lt;tr&gt;
-&lt;th&gt;項目&lt;/th&gt;
-&lt;th&gt;データ&lt;/th&gt;
-&lt;/tr&gt;
-&lt;/thead&gt;
-&lt;tbody&gt;
-&lt;tr&gt;
-&lt;td&gt;チャンネル&lt;/td&gt;
-&lt;td&gt;Kamui&lt;/td&gt;
-&lt;/tr&gt;
-&lt;tr&gt;
-&lt;td&gt;視聴数&lt;/td&gt;
-&lt;td&gt;60,044回&lt;/td&gt;
-&lt;/tr&gt;
-&lt;tr&gt;
-&lt;td&gt;いいね&lt;/td&gt;
-&lt;td&gt;2,455&lt;/td&gt;
-&lt;/tr&gt;
-&lt;tr&gt;
-&lt;td&gt;総合ランキング&lt;/td&gt;
-&lt;td&gt;34位&lt;/td&gt;
-&lt;/tr&gt;
-&lt;/tbody&gt;
-&lt;/table&gt;
-&lt;p&gt;&lt;a class="link" href="https://www.youtube.com/watch?v=JNaCIli4NN8" target="_blank" rel="noopener"
-&gt;📺 YouTubeで視聴&lt;/a&gt;&lt;/p&gt;
-&lt;h3 id="12位-showyrenzo--filix王---jojo-prodonyourmaxx"&gt;12位: ShowyRENZO &amp;amp; Filix王 - JOJO★ (prod.onyourmaxx)
-&lt;/h3&gt;
-&lt;div class="video-embed-container youtube-embed"&gt;
-&lt;div class="youtube-wrapper"&gt;
-&lt;iframe
-width="560"
-height="315"
-src="https://www.youtube-nocookie.com/embed/w23KFh36S0Q?rel=0&amp;modestbranding=1"
-title="動画"
-frameborder="0"
-allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture"
-allowfullscreen
-loading="lazy"&gt;
-&lt;/iframe&gt;
-&lt;/div&gt;
-&lt;/div&gt;
-&lt;style&gt;
-.video-embed-container {
-margin: 20px 0;
-border-radius: 12px;
-overflow: hidden;
-box-shadow: 0 4px 12px rgba(0,0,0,0.1);
-}
-.youtube-wrapper {
-position: relative;
-padding-bottom: 56.25%;
-height: 0;
-overflow: hidden;
-background: #000;
-}
-.youtube-wrapper iframe {
-position: absolute;
-top: 0;
-left: 0;
-width: 100%;
-height: 100%;
-border: 0;
-}
-.tiktok-wrapper {
-display: flex;
-justify-content: center;
-margin: 20px 0;
-}
-.tiktok-embed {
-max-width: 605px;
-min-width: 325px;
-}
-.instagram-wrapper {
-display: flex;
-justify-content: center;
-margin: 20px 0;
-}
-.instagram-media {
-max-width: 540px;
-min-width: 326px;
-}
-.twitter-wrapper {
-display: flex;
-justify-content: center;
-margin: 20px 0;
-}
-.video-placeholder,
-.tiktok-placeholder,
-.instagram-placeholder,
-.twitter-placeholder {
-background: var(--card-background);
-border: 2px dashed var(--card-separator-color);
-border-radius: 12px;
-padding: 30px;
-text-align: center;
-color: var(--card-text-color-main);
-}
-.video-placeholder p,
-.tiktok-placeholder p,
-.instagram-placeholder p,
-.twitter-placeholder p {
-margin-bottom: 15px;
-font-size: 1.1rem;
-font-weight: 500;
-}
-.video-placeholder a,
-.tiktok-placeholder a,
-.instagram-placeholder a,
-.twitter-placeholder a {
-display: inline-block;
-padding: 10px 20px;
-background: var(--accent-color);
-color: white;
-text-decoration: none;
-border-radius: 6px;
-font-weight: 500;
-transition: background 0.2s ease;
-}
-.video-placeholder a:hover,
-.tiktok-placeholder a:hover,
-.instagram-placeholder a:hover,
-.twitter-placeholder a:hover {
-background: var(--accent-color-darker);
-}
-@media (max-width: 768px) {
-.video-embed-container {
-margin: 15px -10px;
-border-radius: 8px;
-}
-.youtube-wrapper iframe {
-border-radius: 0;
-}
-.tiktok-embed,
-.instagram-media {
-min-width: 300px;
-max-width: 100%;
-}
-}
-.youtube-embed {
-border-left: 4px solid #FF0000;
-}
-.tiktok-embed {
-border-left: 4px solid #000000;
-}
-.instagram-embed {
-border-left: 4px solid #E4405F;
-}
-.twitter-embed {
-border-left: 4px solid #1DA1F2;
-}
-&lt;/style&gt;
-&lt;table&gt;
-&lt;thead&gt;
-&lt;tr&gt;
-&lt;th&gt;項目&lt;/th&gt;
-&lt;th&gt;データ&lt;/th&gt;
-&lt;/tr&gt;
-&lt;/thead&gt;
-&lt;tbody&gt;
-&lt;tr&gt;
-&lt;td&gt;チャンネル&lt;/td&gt;
-&lt;td&gt;Showy&lt;/td&gt;
-&lt;/tr&gt;
-&lt;tr&gt;
-&lt;td&gt;視聴数&lt;/td&gt;
-&lt;td&gt;51,375回&lt;/td&gt;
-&lt;/tr&gt;
-&lt;tr&gt;
-&lt;td&gt;いいね&lt;/td&gt;
-&lt;td&gt;2,166&lt;/td&gt;
-&lt;/tr&gt;
-&lt;tr&gt;
-&lt;td&gt;総合ランキング&lt;/td&gt;
-&lt;td&gt;36位&lt;/td&gt;
-&lt;/tr&gt;
-&lt;/tbody&gt;
-&lt;/table&gt;
-&lt;p&gt;&lt;a class="link" href="https://www.youtube.com/watch?v=w23KFh36S0Q" target="_blank" rel="noopener"
-&gt;📺 YouTubeで視聴&lt;/a&gt;&lt;/p&gt;
-&lt;h3 id="13位-beyond-the-night-feat-佐倉綾音as-ガブリエル-井上和from-乃木坂46"&gt;13位: Beyond the Night feat. 佐倉綾音(as ガブリエル), 井上和(from 乃木坂46)
-&lt;/h3&gt;
-&lt;div class="video-embed-container youtube-embed"&gt;
-&lt;div class="youtube-wrapper"&gt;
-&lt;iframe
-width="560"
-height="315"
-src="https://www.youtube-nocookie.com/embed/s8N1mZg0T3w?rel=0&amp;modestbranding=1"
-title="動画"
-frameborder="0"
-allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture"
-allowfullscreen
-loading="lazy"&gt;
-&lt;/iframe&gt;
-&lt;/div&gt;
-&lt;/div&gt;
-&lt;style&gt;
-.video-embed-container {
-margin: 20px 0;
-border-radius: 12px;
-overflow: hidden;
-box-shadow: 0 4px 12px rgba(0,0,0,0.1);
-}
-.youtube-wrapper {
-position: relative;
-padding-bottom: 56.25%;
-height: 0;
-overflow: hidden;
-background: #000;
-}
-.youtube-wrapper iframe {
-position: absolute;
-top: 0;
-left: 0;
-width: 100%;
-height: 100%;
-border: 0;
-}
-.tiktok-wrapper {
-display: flex;
-justify-content: center;
-margin: 20px 0;
-}
-.tiktok-embed {
-max-width: 605px;
-min-width: 325px;
-}
-.instagram-wrapper {
-display: flex;
-justify-content: center;
-margin: 20px 0;
-}
-.instagram-media {
-max-width: 540px;
-min-width: 326px;
-}
-.twitter-wrapper {
-display: flex;
-justify-content: center;
-margin: 20px 0;
-}
-.video-placeholder,
-.tiktok-placeholder,
-.instagram-placeholder,
-.twitter-placeholder {
-background: var(--card-background);
-border: 2px dashed var(--card-separator-color);
-border-radius: 12px;
-padding: 30px;
-text-align: center;
-color: var(--card-text-color-main);
-}
-.video-placeholder p,
-.tiktok-placeholder p,
-.instagram-placeholder p,
-.twitter-placeholder p {
-margin-bottom: 15px;
-font-size: 1.1rem;
-font-weight: 500;
-}
-.video-placeholder a,
-.tiktok-placeholder a,
-.instagram-placeholder a,
-.twitter-placeholder a {
-display: inline-block;
-padding: 10px 20px;
-background: var(--accent-color);
-color: white;
-text-decoration: none;
-border-radius: 6px;
-font-weight: 500;
-transition: background 0.2s ease;
-}
-.video-placeholder a:hover,
-.tiktok-placeholder a:hover,
-.instagram-placeholder a:hover,
-.twitter-placeholder a:hover {
-background: var(--accent-color-darker);
-}
-@media (max-width: 768px) {
-.video-embed-container {
-margin: 15px -10px;
-border-radius: 8px;
-}
-.youtube-wrapper iframe {
-border-radius: 0;
-}
-.tiktok-embed,
-.instagram-media {
-min-width: 300px;
-max-width: 100%;
-}
-}
-.youtube-embed {
-border-left: 4px solid #FF0000;
-}
-.tiktok-embed {
-border-left: 4px solid #000000;
-}
-.instagram-embed {
-border-left: 4px solid #E4405F;
-}
-.twitter-embed {
-border-left: 4px solid #1DA1F2;
-}
-&lt;/style&gt;
-&lt;table&gt;
-&lt;thead&gt;
-&lt;tr&gt;
-&lt;th&gt;項目&lt;/th&gt;
-&lt;th&gt;データ&lt;/th&gt;
-&lt;/tr&gt;
-&lt;/thead&gt;
-&lt;tbody&gt;
-&lt;tr&gt;
-&lt;td&gt;チャンネル&lt;/td&gt;
-&lt;td&gt;TeddyLoid - Topic&lt;/td&gt;
-&lt;/tr&gt;
-&lt;tr&gt;
-&lt;td&gt;視聴数&lt;/td&gt;
-&lt;td&gt;114,639回&lt;/td&gt;
-&lt;/tr&gt;
-&lt;tr&gt;
-&lt;td&gt;いいね&lt;/td&gt;
-&lt;td&gt;2,710&lt;/td&gt;
-&lt;/tr&gt;
-&lt;tr&gt;
-&lt;td&gt;総合ランキング&lt;/td&gt;
-&lt;td&gt;37位&lt;/td&gt;
-&lt;/tr&gt;
-&lt;/tbody&gt;
-&lt;/table&gt;
-&lt;p&gt;&lt;a class="link" href="https://www.youtube.com/watch?v=s8N1mZg0T3w" target="_blank" rel="noopener"
-&gt;📺 YouTubeで視聴&lt;/a&gt;&lt;/p&gt;
-&lt;h3 id="14位-神々の襷たすき"&gt;14位: 神々の襷(たすき)
-&lt;/h3&gt;
-&lt;div class="video-embed-container youtube-embed"&gt;
-&lt;div class="youtube-wrapper"&gt;
-&lt;iframe
-width="560"
-height="315"
-src="https://www.youtube-nocookie.com/embed/sxyPDk8iVgg?rel=0&amp;modestbranding=1"
-title="動画"
-frameborder="0"
-allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture"
-allowfullscreen
-loading="lazy"&gt;
-&lt;/iframe&gt;
-&lt;/div&gt;
-&lt;/div&gt;
-&lt;style&gt;
-.video-embed-container {
-margin: 20px 0;
-border-radius: 12px;
-overflow: hidden;
-box-shadow: 0 4px 12px rgba(0,0,0,0.1);
-}
-.youtube-wrapper {
-position: relative;
-padding-bottom: 56.25%;
-height: 0;
-overflow: hidden;
-background: #000;
-}
-.youtube-wrapper iframe {
-position: absolute;
-top: 0;
-left: 0;
-width: 100%;
-height: 100%;
-border: 0;
-}
-.tiktok-wrapper {
-display: flex;
-justify-content: center;
-margin: 20px 0;
-}
-.tiktok-embed {
-max-width: 605px;
-min-width: 325px;
-}
-.instagram-wrapper {
-display: flex;
-justify-content: center;
-margin: 20px 0;
-}
-.instagram-media {
-max-width: 540px;
-min-width: 326px;
-}
-.twitter-wrapper {
-display: flex;
-justify-content: center;
-margin: 20px 0;
-}
-.video-placeholder,
-.tiktok-placeholder,
-.instagram-placeholder,
-.twitter-placeholder {
-background: var(--card-background);
-border: 2px dashed var(--card-separator-color);
-border-radius: 12px;
-padding: 30px;
-text-align: center;
-color: var(--card-text-color-main);
-}
-.video-placeholder p,
-.tiktok-placeholder p,
-.instagram-placeholder p,
-.twitter-placeholder p {
-margin-bottom: 15px;
-font-size: 1.1rem;
-font-weight: 500;
-}
-.video-placeholder a,
-.tiktok-placeholder a,
-.instagram-placeholder a,
-.twitter-placeholder a {
-display: inline-block;
-padding: 10px 20px;
-background: var(--accent-color);
-color: white;
-text-decoration: none;
-border-radius: 6px;
-font-weight: 500;
-transition: background 0.2s ease;
-}
-.video-placeholder a:hover,
-.tiktok-placeholder a:hover,
-.instagram-placeholder a:hover,
-.twitter-placeholder a:hover {
-background: var(--accent-color-darker);
-}
-@media (max-width: 768px) {
-.video-embed-container {
-margin: 15px -10px;
-border-radius: 8px;
-}
-.youtube-wrapper iframe {
-border-radius: 0;
-}
-.tiktok-embed,
-.instagram-media {
-min-width: 300px;
-max-width: 100%;
-}
-}
-.youtube-embed {
-border-left: 4px solid #FF0000;
-}
-.tiktok-embed {
-border-left: 4px solid #000000;
-}
-.instagram-embed {
-border-left: 4px solid #E4405F;
-}
-.twitter-embed {
-border-left: 4px solid #1DA1F2;
-}
-&lt;/style&gt;
-&lt;table&gt;
-&lt;thead&gt;
-&lt;tr&gt;
-&lt;th&gt;項目&lt;/th&gt;
-&lt;th&gt;データ&lt;/th&gt;
-&lt;/tr&gt;
-&lt;/thead&gt;
-&lt;tbody&gt;
-&lt;tr&gt;
-&lt;td&gt;チャンネル&lt;/td&gt;
-&lt;td&gt;Keisuke Kuwata - Topic&lt;/td&gt;
-&lt;/tr&gt;
-&lt;tr&gt;
-&lt;td&gt;視聴数&lt;/td&gt;
-&lt;td&gt;43,366回&lt;/td&gt;
-&lt;/tr&gt;
-&lt;tr&gt;
-&lt;td&gt;いいね&lt;/td&gt;
-&lt;td&gt;1,196&lt;/td&gt;
-&lt;/tr&gt;
-&lt;tr&gt;
-&lt;td&gt;総合ランキング&lt;/td&gt;
-&lt;td&gt;38位&lt;/td&gt;
-&lt;/tr&gt;
-&lt;/tbody&gt;
-&lt;/table&gt;
-&lt;p&gt;&lt;a class="link" href="https://www.youtube.com/watch?v=sxyPDk8iVgg" target="_blank" rel="noopener"
-&gt;📺 YouTubeで視聴&lt;/a&gt;&lt;/p&gt;
-&lt;h3 id="15位-小さな一歩"&gt;15位: 小さな一歩
-&lt;/h3&gt;
-&lt;div class="video-embed-container youtube-embed"&gt;
-&lt;div class="youtube-wrapper"&gt;
-&lt;iframe
-width="560"
-height="315"
-src="https://www.youtube-nocookie.com/embed/XjVKNMr3h_c?rel=0&amp;modestbranding=1"
-title="動画"
-frameborder="0"
-allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture"
-allowfullscreen
-loading="lazy"&gt;
-&lt;/iframe&gt;
-&lt;/div&gt;
-&lt;/div&gt;
-&lt;style&gt;
-.video-embed-container {
-margin: 20px 0;
-border-radius: 12px;
-overflow: hidden;
-box-shadow: 0 4px 12px rgba(0,0,0,0.1);
-}
-.youtube-wrapper {
-position: relative;
-padding-bottom: 56.25%;
-height: 0;
-overflow: hidden;
-background: #000;
-}
-.youtube-wrapper iframe {
-position: absolute;
-top: 0;
-left: 0;
-width: 100%;
-height: 100%;
-border: 0;
-}
-.tiktok-wrapper {
-display: flex;
-justify-content: center;
-margin: 20px 0;
-}
-.tiktok-embed {
-max-width: 605px;
-min-width: 325px;
-}
-.instagram-wrapper {
-display: flex;
-justify-content: center;
-margin: 20px 0;
-}
-.instagram-media {
-max-width: 540px;
-min-width: 326px;
-}
-.twitter-wrapper {
-display: flex;
-justify-content: center;
-margin: 20px 0;
-}
-.video-placeholder,
-.tiktok-placeholder,
-.instagram-placeholder,
-.twitter-placeholder {
-background: var(--card-background);
-border: 2px dashed var(--card-separator-color);
-border-radius: 12px;
-padding: 30px;
-text-align: center;
-color: var(--card-text-color-main);
-}
-.video-placeholder p,
-.tiktok-placeholder p,
-.instagram-placeholder p,
-.twitter-placeholder p {
-margin-bottom: 15px;
-font-size: 1.1rem;
-font-weight: 500;
-}
-.video-placeholder a,
-.tiktok-placeholder a,
-.instagram-placeholder a,
-.twitter-placeholder a {
-display: inline-block;
-padding: 10px 20px;
-background: var(--accent-color);
-color: white;
-text-decoration: none;
-border-radius: 6px;
-font-weight: 500;
-transition: background 0.2s ease;
-}
-.video-placeholder a:hover,
-.tiktok-placeholder a:hover,
-.instagram-placeholder a:hover,
-.twitter-placeholder a:hover {
-background: var(--accent-color-darker);
-}
-@media (max-width: 768px) {
-.video-embed-container {
-margin: 15px -10px;
-border-radius: 8px;
-}
-.youtube-wrapper iframe {
-border-radius: 0;
-}
-.tiktok-embed,
-.instagram-media {
-min-width: 300px;
-max-width: 100%;
-}
-}
-.youtube-embed {
-border-left: 4px solid #FF0000;
-}
-.tiktok-embed {
-border-left: 4px solid #000000;
-}
-.instagram-embed {
-border-left: 4px solid #E4405F;
-}
-.twitter-embed {
-border-left: 4px solid #1DA1F2;
-}
-&lt;/style&gt;
-&lt;table&gt;
-&lt;thead&gt;
-&lt;tr&gt;
-&lt;th&gt;項目&lt;/th&gt;
-&lt;th&gt;データ&lt;/th&gt;
-&lt;/tr&gt;
-&lt;/thead&gt;
-&lt;tbody&gt;
-&lt;tr&gt;
-&lt;td&gt;チャンネル&lt;/td&gt;
-&lt;td&gt;Arata Toriumi - Topic&lt;/td&gt;
-&lt;/tr&gt;
-&lt;tr&gt;
-&lt;td&gt;視聴数&lt;/td&gt;
-&lt;td&gt;13,394回&lt;/td&gt;
-&lt;/tr&gt;
-&lt;tr&gt;
-&lt;td&gt;いいね&lt;/td&gt;
-&lt;td&gt;477&lt;/td&gt;
-&lt;/tr&gt;
-&lt;tr&gt;
-&lt;td&gt;総合ランキング&lt;/td&gt;
-&lt;td&gt;40位&lt;/td&gt;
-&lt;/tr&gt;
-&lt;/tbody&gt;
-&lt;/table&gt;
-&lt;p&gt;&lt;a class="link" href="https://www.youtube.com/watch?v=XjVKNMr3h_c" target="_blank" rel="noopener"
 &gt;📺 YouTubeで視聴&lt;/a&gt;&lt;/p&gt;
 &lt;p&gt;&lt;strong&gt;次回更新&lt;/strong&gt;: 明日 09:00予定&lt;/p&gt;</description></item></channel></rss>
